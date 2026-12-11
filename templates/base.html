@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Đơn hàng{% endblock %} | Order Intelligence</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="/static/css/style.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="side">
+    <strong><i class="bi bi-box-seam"></i> Order Intelligence</strong>
+    <a href="/html/orders"><i class="bi bi-table"></i> Đơn hàng</a>
+    <a href="/html/orders#email-logs"><i class="bi bi-envelope"></i> Email AI</a>
+    <a href="/docs"><i class="bi bi-code-slash"></i> API Docs</a>
+  </nav>
+  <main>
+    <header>
+      <div><small>{% block crumb %}Đơn hàng{% endblock %}</small><h1>{{ self.title() }}</h1></div>
+      <a class="btn btn-primary" href="/html/orders/create"><i class="bi bi-plus-lg"></i> Tạo đơn</a>
+    </header>
+    {% block content %}{% endblock %}
+  </main>
+  <script src="/static/js/main.js"></script>
+</body>
+</html>

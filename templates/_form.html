@@ -1,0 +1,11 @@
+{% if errors %}<div class="notice">Hãy kiểm tra các ô được đánh dấu: không để trống, không quá dài.</div>{% endif %}
+<label class="form-label" for="name">Tên khách hàng</label>
+<input id="name" name="customer_name" class="form-control mb-3 {{ 'is-invalid' if 'customer_name' in errors }}" value="{{ form.customer_name }}" maxlength="200" required>
+<label class="form-label" for="desc">Mô tả đơn hàng</label>
+<textarea id="desc" name="product_description" rows="5" class="form-control mb-3 {{ 'is-invalid' if 'product_description' in errors }}" maxlength="2000" required>{{ form.product_description }}</textarea>
+<div class="meter mb-3" aria-live="polite">
+  <div id="meter-text" class="muted">Nhập mô tả để xem mức ưu tiên dự đoán.</div>
+  {% for p in ["High","Medium","Low"] %}
+  <div class="meter-row"><span class="{{ p }}">{{ p }}</span><div class="track"><div class="bg-{{ p }}" data-bar="{{ p }}"></div></div><span data-value="{{ p }}">0%</span></div>
+  {% endfor %}
+</div>

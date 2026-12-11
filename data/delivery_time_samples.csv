@@ -1,0 +1,1501 @@
+order_id,customer_name,product_description,priority,status
+901,Mẫu bổ sung,"khách đặt 4 laptop, giao trong 5 phút",High,Pending
+902,Mẫu bổ sung,ngay lập tức giao 8 ghế văn phòng,High,Pending
+903,Mẫu bổ sung,"khách đặt 18 máy in, giao trong 2 giờ",High,Pending
+904,Mẫu bổ sung,giao 1 máy in trong chốc lát,High,Pending
+905,Mẫu bổ sung,vào ngày mai giao 17 máy khoan,High,Pending
+906,Mẫu bổ sung,giao cho chị một cái hộp khẩu trang 12 giờ nữa,High,Pending
+907,Mẫu bổ sung,cần 8 quạt đứng trong 5 phút,High,Pending
+908,Mẫu bổ sung,một chút nữa giao cho thầy 1 bàn làm việc,High,Pending
+909,Mẫu bổ sung,"khách đặt 14 chuột, giao trong 5 phút",High,Pending
+910,Mẫu bổ sung,sau 5 phút giao 7 bàn làm việc,High,Pending
+911,Mẫu bổ sung,giao 3 tủ hồ sơ gấp,High,Pending
+912,Mẫu bổ sung,trong 1 phút gửi cho anh 12 máy khoan,High,Pending
+913,Mẫu bổ sung,trong 8 giờ giao cho thầy 2 hộp khẩu trang,High,Pending
+914,Mẫu bổ sung,giao cho chị một cái nồi cơm điện 2 phút nữa,High,Pending
+915,Mẫu bổ sung,giao 18 màn hình sau 30 phút,High,Pending
+916,Mẫu bổ sung,giao cho chị một cái hộp khẩu trang trong 24 giờ,High,Pending
+917,Mẫu bổ sung,giao 8 bàn làm việc trong 15 phút,High,Pending
+918,Mẫu bổ sung,giao 8 đèn bàn gấp,High,Pending
+919,Mẫu bổ sung,cần 9 quạt đứng sau 30 phút,High,Pending
+920,Mẫu bổ sung,trong ít phút giao 12 chuột,High,Pending
+921,Mẫu bổ sung,"khách đặt 9 hộp khẩu trang, giao trong 2 giờ",High,Pending
+922,Mẫu bổ sung,giao cho chị một cái bình nước sớm nhất có thể,High,Pending
+923,Mẫu bổ sung,trong 2 phút giao 15 tủ hồ sơ,High,Pending
+924,Mẫu bổ sung,"khách đặt 18 thùng giấy A4, giao sau 1 phút",High,Pending
+925,Mẫu bổ sung,sáng mai giao cho thầy 2 thùng giấy A4,High,Pending
+926,Mẫu bổ sung,trong 2 phút giao cho thầy 11 tủ hồ sơ,High,Pending
+927,Mẫu bổ sung,giao 7 nồi cơm điện trong 45 phút,High,Pending
+928,Mẫu bổ sung,trong 8 giờ giao 16 tủ hồ sơ,High,Pending
+929,Mẫu bổ sung,sớm nhất có thể giao 9 ghế văn phòng,High,Pending
+930,Mẫu bổ sung,"khách đặt 18 bình nước, giao trong 1 phút",High,Pending
+931,Mẫu bổ sung,"khách đặt 19 tủ hồ sơ, giao 15 phút nữa",High,Pending
+932,Mẫu bổ sung,1 giờ nữa gửi cho anh 8 ghế văn phòng,High,Pending
+933,Mẫu bổ sung,cần 3 bàn làm việc trong 1 ngày,High,Pending
+934,Mẫu bổ sung,một chút nữa giao cho thầy 4 ghế văn phòng,High,Pending
+935,Mẫu bổ sung,trong 24 giờ giao cho thầy 14 máy khoan,High,Pending
+936,Mẫu bổ sung,cần 13 máy khoan trong 12 giờ,High,Pending
+937,Mẫu bổ sung,giao cho chị một cái bình nước trong hôm nay,High,Pending
+938,Mẫu bổ sung,"khách đặt 4 áo đồng phục, giao 6 giờ nữa",High,Pending
+939,Mẫu bổ sung,sau 5 phút giao cho thầy 9 bàn làm việc,High,Pending
+940,Mẫu bổ sung,giao 10 tủ hồ sơ một chút nữa,High,Pending
+941,Mẫu bổ sung,cần 1 hộp khẩu trang trong 1 phút,High,Pending
+942,Mẫu bổ sung,giao cho chị một cái bình nước ngay lập tức,High,Pending
+943,Mẫu bổ sung,sau 12 giờ giao cho thầy 10 đèn bàn,High,Pending
+944,Mẫu bổ sung,giao cho chị một cái ghế văn phòng 1 phút nữa,High,Pending
+945,Mẫu bổ sung,3 giờ nữa giao cho thầy 6 bình nước,High,Pending
+946,Mẫu bổ sung,giao 20 chuột sau 3 giờ,High,Pending
+947,Mẫu bổ sung,giao 4 nồi cơm điện sau 30 phút,High,Pending
+948,Mẫu bổ sung,trong một ngày giao cho thầy 10 thùng giấy A4,High,Pending
+949,Mẫu bổ sung,trong 5 giờ giao 19 máy in,High,Pending
+950,Mẫu bổ sung,"khách đặt 16 đèn bàn, giao trong 24 giờ",High,Pending
+951,Mẫu bổ sung,chốc nữa giao cho thầy 18 bàn làm việc,High,Pending
+952,Mẫu bổ sung,tí nữa giao 16 bình nước,High,Pending
+953,Mẫu bổ sung,trong 2 giờ gửi cho anh 17 đèn bàn,High,Pending
+954,Mẫu bổ sung,trong vài phút giao 18 bàn làm việc,High,Pending
+955,Mẫu bổ sung,"khách đặt 10 tủ hồ sơ, giao 1 phút nữa",High,Pending
+956,Mẫu bổ sung,cần 17 quạt đứng một lát nữa,High,Pending
+957,Mẫu bổ sung,sau 5 phút giao 8 máy in,High,Pending
+958,Mẫu bổ sung,giao 19 bình nước ngay sau đây,High,Pending
+959,Mẫu bổ sung,giao cho chị một cái laptop trong 2 giờ,High,Pending
+960,Mẫu bổ sung,"khách đặt 2 thùng giấy A4, giao trong 24 giờ",High,Pending
+961,Mẫu bổ sung,giao 11 máy in 1 giờ nữa,High,Pending
+962,Mẫu bổ sung,sau 3 giờ giao 9 áo đồng phục,High,Pending
+963,Mẫu bổ sung,sau 1 giờ giao 18 ghế văn phòng,High,Pending
+964,Mẫu bổ sung,30 phút nữa giao 16 bàn làm việc,High,Pending
+965,Mẫu bổ sung,trong 3 giờ giao 4 máy in,High,Pending
+966,Mẫu bổ sung,trong 12 giờ gửi cho anh 14 tủ hồ sơ,High,Pending
+967,Mẫu bổ sung,gấp giao cho thầy 2 áo đồng phục,High,Pending
+968,Mẫu bổ sung,giao 13 hộp khẩu trang sau 5 phút,High,Pending
+969,Mẫu bổ sung,ít phút nữa giao cho thầy 4 thùng giấy A4,High,Pending
+970,Mẫu bổ sung,một chốc nữa giao 18 quạt đứng,High,Pending
+971,Mẫu bổ sung,cần 6 màn hình trong 12 giờ,High,Pending
+972,Mẫu bổ sung,gấp giao 3 quạt đứng,High,Pending
+973,Mẫu bổ sung,giao 18 đèn bàn trong hôm nay,High,Pending
+974,Mẫu bổ sung,giao 8 ghế văn phòng 30 phút nữa,High,Pending
+975,Mẫu bổ sung,cần 16 thùng giấy A4 15 phút nữa,High,Pending
+976,Mẫu bổ sung,giao 6 tủ hồ sơ hôm nay,High,Pending
+977,Mẫu bổ sung,cần 9 nồi cơm điện trong 8 giờ,High,Pending
+978,Mẫu bổ sung,sau 3 giờ gửi cho anh 14 hộp khẩu trang,High,Pending
+979,Mẫu bổ sung,trong chốc lát giao 7 màn hình,High,Pending
+980,Mẫu bổ sung,giao 19 hộp khẩu trang 12 giờ nữa,High,Pending
+981,Mẫu bổ sung,giao 11 laptop trong 1 ngày,High,Pending
+982,Mẫu bổ sung,giao cho chị một cái bình nước 3 giờ nữa,High,Pending
+983,Mẫu bổ sung,trong 5 giờ giao 2 bình nước,High,Pending
+984,Mẫu bổ sung,trong 24 giờ giao cho thầy 6 máy in,High,Pending
+985,Mẫu bổ sung,"khách đặt 8 tủ hồ sơ, giao một lát nữa",High,Pending
+986,Mẫu bổ sung,giao cho chị một cái máy khoan chiều mai,High,Pending
+987,Mẫu bổ sung,giao cho chị một cái tủ hồ sơ 2 giờ nữa,High,Pending
+988,Mẫu bổ sung,trong 45 phút gửi cho anh 9 thùng giấy A4,High,Pending
+989,Mẫu bổ sung,chốc nữa giao 9 tủ hồ sơ,High,Pending
+990,Mẫu bổ sung,"khách đặt 10 quạt đứng, giao trong 45 phút",High,Pending
+991,Mẫu bổ sung,trong 8 giờ giao cho thầy 3 laptop,High,Pending
+992,Mẫu bổ sung,giao cho chị một cái máy in trong 2 giờ,High,Pending
+993,Mẫu bổ sung,giao cho chị một cái bình nước trong 1 phút,High,Pending
+994,Mẫu bổ sung,trong 24 giờ giao 12 nồi cơm điện,High,Pending
+995,Mẫu bổ sung,một chút nữa giao 12 màn hình,High,Pending
+996,Mẫu bổ sung,cần 18 hộp khẩu trang trong 20 phút,High,Pending
+997,Mẫu bổ sung,giao cho chị một cái laptop trong 20 phút,High,Pending
+998,Mẫu bổ sung,"khách đặt 4 nồi cơm điện, giao một chốc nữa",High,Pending
+999,Mẫu bổ sung,ngay lập tức gửi cho anh 4 nồi cơm điện,High,Pending
+1000,Mẫu bổ sung,"khách đặt 18 ghế văn phòng, giao trong 2 phút",High,Pending
+1001,Mẫu bổ sung,sau 5 phút gửi cho anh 20 thùng giấy A4,High,Pending
+1002,Mẫu bổ sung,sau 3 giờ giao 9 bình nước,High,Pending
+1003,Mẫu bổ sung,trong 2 giờ gửi cho anh 2 máy in,High,Pending
+1004,Mẫu bổ sung,hôm nay giao cho thầy 9 laptop,High,Pending
+1005,Mẫu bổ sung,trong 1 phút gửi cho anh 5 áo đồng phục,High,Pending
+1006,Mẫu bổ sung,trong 2 giờ giao 15 bình nước,High,Pending
+1007,Mẫu bổ sung,"khách đặt 5 bình nước, giao sáng mai",High,Pending
+1008,Mẫu bổ sung,một lúc nữa giao cho thầy 12 máy khoan,High,Pending
+1009,Mẫu bổ sung,cần 5 laptop trong 30 phút,High,Pending
+1010,Mẫu bổ sung,sau 15 phút gửi cho anh 2 nồi cơm điện,High,Pending
+1011,Mẫu bổ sung,ngay lập tức giao 8 áo đồng phục,High,Pending
+1012,Mẫu bổ sung,30 phút nữa gửi cho anh 18 nồi cơm điện,High,Pending
+1013,Mẫu bổ sung,giao cho chị một cái nồi cơm điện ngay sau đó,High,Pending
+1014,Mẫu bổ sung,một tí nữa giao cho thầy 6 bàn làm việc,High,Pending
+1015,Mẫu bổ sung,cần 1 ghế văn phòng sau 2 phút,High,Pending
+1016,Mẫu bổ sung,sớm nhất có thể giao cho thầy 14 bàn làm việc,High,Pending
+1017,Mẫu bổ sung,ngay lập tức gửi cho anh 6 bàn làm việc,High,Pending
+1018,Mẫu bổ sung,cần 2 đèn bàn sau 1 giờ,High,Pending
+1019,Mẫu bổ sung,trong 8 giờ giao 7 đèn bàn,High,Pending
+1020,Mẫu bổ sung,ngay sau đây gửi cho anh 10 đèn bàn,High,Pending
+1021,Mẫu bổ sung,ít phút nữa giao 1 áo đồng phục,High,Pending
+1022,Mẫu bổ sung,cần 11 màn hình trong 24 giờ,High,Pending
+1023,Mẫu bổ sung,1 giờ nữa giao cho thầy 9 chuột,High,Pending
+1024,Mẫu bổ sung,cần 18 chuột vào ngày mai,High,Pending
+1025,Mẫu bổ sung,giao 9 ghế văn phòng trong 1 phút,High,Pending
+1026,Mẫu bổ sung,giao 4 máy khoan trong 3 giờ,High,Pending
+1027,Mẫu bổ sung,1 giờ nữa gửi cho anh 11 tủ hồ sơ,High,Pending
+1028,Mẫu bổ sung,giao 13 nồi cơm điện ít phút nữa,High,Pending
+1029,Mẫu bổ sung,trong 3 giờ gửi cho anh 2 hộp khẩu trang,High,Pending
+1030,Mẫu bổ sung,giao 17 nồi cơm điện 6 giờ nữa,High,Pending
+1031,Mẫu bổ sung,"khách đặt 7 chuột, giao trong 3 giờ",High,Pending
+1032,Mẫu bổ sung,giao 11 máy khoan trong 45 phút,High,Pending
+1033,Mẫu bổ sung,"khách đặt 4 hộp khẩu trang, giao trong 20 phút",High,Pending
+1034,Mẫu bổ sung,giao cho chị một cái áo đồng phục 30 phút nữa,High,Pending
+1035,Mẫu bổ sung,trong 15 phút gửi cho anh 13 hộp khẩu trang,High,Pending
+1036,Mẫu bổ sung,giao cho chị một cái thùng giấy A4 trong 1 giờ,High,Pending
+1037,Mẫu bổ sung,"khách đặt 13 áo đồng phục, giao một tí nữa",High,Pending
+1038,Mẫu bổ sung,giao cho chị một cái màn hình 15 phút nữa,High,Pending
+1039,Mẫu bổ sung,giao cho chị một cái màn hình trong 10 phút,High,Pending
+1040,Mẫu bổ sung,sau 1 phút giao 14 bàn làm việc,High,Pending
+1041,Mẫu bổ sung,cần 15 quạt đứng trong chốc lát,High,Pending
+1042,Mẫu bổ sung,giao cho chị một cái bàn làm việc tí nữa,High,Pending
+1043,Mẫu bổ sung,"khách đặt 3 màn hình, giao 1 giờ nữa",High,Pending
+1044,Mẫu bổ sung,"khách đặt 20 chuột, giao ngay bây giờ",High,Pending
+1045,Mẫu bổ sung,trong 30 phút giao cho thầy 8 áo đồng phục,High,Pending
+1046,Mẫu bổ sung,vào ngày mai giao 7 ghế văn phòng,High,Pending
+1047,Mẫu bổ sung,giao 8 quạt đứng trong 2 giờ,High,Pending
+1048,Mẫu bổ sung,cần 14 nồi cơm điện ít phút nữa,High,Pending
+1049,Mẫu bổ sung,"khách đặt 13 quạt đứng, giao 15 phút nữa",High,Pending
+1050,Mẫu bổ sung,hôm nay giao 5 áo đồng phục,High,Pending
+1051,Mẫu bổ sung,trong 2 giờ giao cho thầy 4 bàn làm việc,High,Pending
+1052,Mẫu bổ sung,2 giờ nữa giao 6 bàn làm việc,High,Pending
+1053,Mẫu bổ sung,cần 2 bình nước sớm nhất có thể,High,Pending
+1054,Mẫu bổ sung,một chốc nữa giao cho thầy 4 quạt đứng,High,Pending
+1055,Mẫu bổ sung,3 giờ nữa giao cho thầy 15 áo đồng phục,High,Pending
+1056,Mẫu bổ sung,giao cho chị một cái chuột trong 4 giờ,High,Pending
+1057,Mẫu bổ sung,giao cho chị một cái tủ hồ sơ trong 6 giờ,High,Pending
+1058,Mẫu bổ sung,trong 1 phút giao 16 quạt đứng,High,Pending
+1059,Mẫu bổ sung,trong 5 phút giao cho thầy 8 đèn bàn,High,Pending
+1060,Mẫu bổ sung,ngay sau đó giao cho thầy 17 quạt đứng,High,Pending
+1061,Mẫu bổ sung,trong 10 phút gửi cho anh 15 máy in,High,Pending
+1062,Mẫu bổ sung,trong 45 phút giao 9 chuột,High,Pending
+1063,Mẫu bổ sung,giao cho chị một cái ghế văn phòng chút nữa,High,Pending
+1064,Mẫu bổ sung,chút nữa giao 13 hộp khẩu trang,High,Pending
+1065,Mẫu bổ sung,"khách đặt 7 máy in, giao trong 1 giờ",High,Pending
+1066,Mẫu bổ sung,cần 11 bình nước trong 12 giờ,High,Pending
+1067,Mẫu bổ sung,cần 2 thùng giấy A4 trong 1 giờ,High,Pending
+1068,Mẫu bổ sung,cần 19 hộp khẩu trang ngày mai,High,Pending
+1069,Mẫu bổ sung,sau 2 giờ giao cho thầy 19 tủ hồ sơ,High,Pending
+1070,Mẫu bổ sung,giao 12 màn hình 5 phút nữa,High,Pending
+1071,Mẫu bổ sung,12 giờ nữa giao cho thầy 14 bình nước,High,Pending
+1072,Mẫu bổ sung,trong giây lát giao cho thầy 20 nồi cơm điện,High,Pending
+1073,Mẫu bổ sung,cần 8 màn hình trong 3 giờ,High,Pending
+1074,Mẫu bổ sung,cần 1 tủ hồ sơ sau 5 phút,High,Pending
+1075,Mẫu bổ sung,"khách đặt 13 hộp khẩu trang, giao tí nữa",High,Pending
+1076,Mẫu bổ sung,chốc nữa giao cho thầy 15 nồi cơm điện,High,Pending
+1077,Mẫu bổ sung,giao cho chị một cái laptop 10 phút nữa,High,Pending
+1078,Mẫu bổ sung,giao cho chị một cái áo đồng phục vào ngày mai,High,Pending
+1079,Mẫu bổ sung,giao 14 ghế văn phòng trong 12 giờ,High,Pending
+1080,Mẫu bổ sung,2 phút nữa giao 2 màn hình,High,Pending
+1081,Mẫu bổ sung,sau 1 phút gửi cho anh 7 quạt đứng,High,Pending
+1082,Mẫu bổ sung,trong 1 giờ gửi cho anh 13 màn hình,High,Pending
+1083,Mẫu bổ sung,ngày mai gửi cho anh 3 quạt đứng,High,Pending
+1084,Mẫu bổ sung,"khách đặt 18 laptop, giao sau 10 phút",High,Pending
+1085,Mẫu bổ sung,chiều mai giao 3 bàn làm việc,High,Pending
+1086,Mẫu bổ sung,trong vài phút giao cho thầy 1 thùng giấy A4,High,Pending
+1087,Mẫu bổ sung,chút nữa giao cho thầy 1 máy khoan,High,Pending
+1088,Mẫu bổ sung,lát nữa giao 5 quạt đứng,High,Pending
+1089,Mẫu bổ sung,giao cho chị một cái quạt đứng càng sớm càng tốt,High,Pending
+1090,Mẫu bổ sung,lát nữa giao cho thầy 12 ghế văn phòng,High,Pending
+1091,Mẫu bổ sung,ngay lập tức giao cho thầy 6 màn hình,High,Pending
+1092,Mẫu bổ sung,giao cho chị một cái nồi cơm điện trong 30 phút,High,Pending
+1093,Mẫu bổ sung,giao cho chị một cái tủ hồ sơ trong vài phút,High,Pending
+1094,Mẫu bổ sung,giao 19 hộp khẩu trang sớm nhất có thể,High,Pending
+1095,Mẫu bổ sung,giao 10 đèn bàn một lát nữa,High,Pending
+1096,Mẫu bổ sung,chiều mai giao cho thầy 19 bàn làm việc,High,Pending
+1097,Mẫu bổ sung,1 phút nữa gửi cho anh 18 tủ hồ sơ,High,Pending
+1098,Mẫu bổ sung,giao 17 áo đồng phục sau 5 phút,High,Pending
+1099,Mẫu bổ sung,giao 14 đèn bàn sau 3 giờ,High,Pending
+1100,Mẫu bổ sung,giao 14 chuột trong 8 giờ,High,Pending
+1101,Mẫu bổ sung,"khách đặt 5 tủ hồ sơ, giao một tí nữa",High,Pending
+1102,Mẫu bổ sung,"khách đặt 17 áo đồng phục, giao trong 2 phút",High,Pending
+1103,Mẫu bổ sung,giao cho chị một cái bàn làm việc sau 2 giờ,High,Pending
+1104,Mẫu bổ sung,cần 14 đèn bàn trong 2 phút,High,Pending
+1105,Mẫu bổ sung,ngay bây giờ gửi cho anh 8 đèn bàn,High,Pending
+1106,Mẫu bổ sung,trong 12 giờ gửi cho anh 15 thùng giấy A4,High,Pending
+1107,Mẫu bổ sung,giao cho chị một cái áo đồng phục 2 phút nữa,High,Pending
+1108,Mẫu bổ sung,sau 1 phút gửi cho anh 1 quạt đứng,High,Pending
+1109,Mẫu bổ sung,sau 15 phút giao 16 thùng giấy A4,High,Pending
+1110,Mẫu bổ sung,trong 5 phút giao cho thầy 9 chuột,High,Pending
+1111,Mẫu bổ sung,giao cho chị một cái máy in ngay sau đó,High,Pending
+1112,Mẫu bổ sung,"khách đặt 14 quạt đứng, giao ngay sau đó",High,Pending
+1113,Mẫu bổ sung,"khách đặt 16 áo đồng phục, giao sau 3 giờ",High,Pending
+1114,Mẫu bổ sung,cần 1 máy in trong 15 phút,High,Pending
+1115,Mẫu bổ sung,sớm nhất có thể giao 13 hộp khẩu trang,High,Pending
+1116,Mẫu bổ sung,sau 1 giờ gửi cho anh 19 chuột,High,Pending
+1117,Mẫu bổ sung,giao cho chị một cái chuột trong 2 giờ,High,Pending
+1118,Mẫu bổ sung,"khách đặt 18 chuột, giao sau 15 phút",High,Pending
+1119,Mẫu bổ sung,"khách đặt 15 màn hình, giao trong 30 phút",High,Pending
+1120,Mẫu bổ sung,ít phút nữa gửi cho anh 8 máy in,High,Pending
+1121,Mẫu bổ sung,6 giờ nữa gửi cho anh 4 hộp khẩu trang,High,Pending
+1122,Mẫu bổ sung,trong chốc lát giao cho thầy 6 thùng giấy A4,High,Pending
+1123,Mẫu bổ sung,"khách đặt 16 màn hình, giao 3 giờ nữa",High,Pending
+1124,Mẫu bổ sung,giao cho chị một cái máy in ít phút nữa,High,Pending
+1125,Mẫu bổ sung,một tí nữa gửi cho anh 8 chuột,High,Pending
+1126,Mẫu bổ sung,6 giờ nữa gửi cho anh 1 hộp khẩu trang,High,Pending
+1127,Mẫu bổ sung,trong 1 ngày giao 9 laptop,High,Pending
+1128,Mẫu bổ sung,giao cho chị một cái hộp khẩu trang chốc nữa,High,Pending
+1129,Mẫu bổ sung,"khách đặt 16 máy in, giao trong hôm nay",High,Pending
+1130,Mẫu bổ sung,giao cho chị một cái quạt đứng sau 2 giờ,High,Pending
+1131,Mẫu bổ sung,cần 11 ghế văn phòng trong 1 ngày,High,Pending
+1132,Mẫu bổ sung,trong 24 giờ gửi cho anh 16 máy in,High,Pending
+1133,Mẫu bổ sung,cần 16 máy in trong 1 ngày,High,Pending
+1134,Mẫu bổ sung,trong 20 phút giao 5 bàn làm việc,High,Pending
+1135,Mẫu bổ sung,giao 8 máy in trong 1 giờ,High,Pending
+1136,Mẫu bổ sung,giao cho chị một cái bàn làm việc trong giây lát,High,Pending
+1137,Mẫu bổ sung,trong 6 giờ giao cho thầy 17 tủ hồ sơ,High,Pending
+1138,Mẫu bổ sung,cần 10 đèn bàn trong 2 giờ,High,Pending
+1139,Mẫu bổ sung,trong một ngày gửi cho anh 19 máy khoan,High,Pending
+1140,Mẫu bổ sung,giao cho chị một cái bàn làm việc trong ít phút,High,Pending
+1141,Mẫu bổ sung,"khách đặt 7 màn hình, giao trong 5 giờ",High,Pending
+1142,Mẫu bổ sung,trong 2 giờ giao 8 ghế văn phòng,High,Pending
+1143,Mẫu bổ sung,trong 6 giờ giao 1 tủ hồ sơ,High,Pending
+1144,Mẫu bổ sung,"khách đặt 20 quạt đứng, giao trong 15 phút",High,Pending
+1145,Mẫu bổ sung,giao 8 màn hình trong 10 phút,High,Pending
+1146,Mẫu bổ sung,"khách đặt 15 máy in, giao ngay sau đây",High,Pending
+1147,Mẫu bổ sung,trong vài phút gửi cho anh 19 áo đồng phục,High,Pending
+1148,Mẫu bổ sung,cần 4 bình nước trong giây lát,High,Pending
+1149,Mẫu bổ sung,"khách đặt 5 nồi cơm điện, giao trong 2 phút",High,Pending
+1150,Mẫu bổ sung,trong một ngày giao cho thầy 5 máy in,High,Pending
+1151,Mẫu bổ sung,trong 10 phút giao 10 máy khoan,High,Pending
+1152,Mẫu bổ sung,cần 4 quạt đứng trong 20 phút,High,Pending
+1153,Mẫu bổ sung,"khách đặt 13 màn hình, giao sau 12 giờ",High,Pending
+1154,Mẫu bổ sung,giao cho chị một cái quạt đứng trong 5 giờ,High,Pending
+1155,Mẫu bổ sung,giao cho chị một cái nồi cơm điện trong 3 giờ,High,Pending
+1156,Mẫu bổ sung,"khách đặt 11 máy khoan, giao càng sớm càng tốt",High,Pending
+1157,Mẫu bổ sung,giao 3 thùng giấy A4 ngày mai,High,Pending
+1158,Mẫu bổ sung,chiều mai giao cho thầy 9 máy khoan,High,Pending
+1159,Mẫu bổ sung,2 giờ nữa giao cho thầy 6 quạt đứng,High,Pending
+1160,Mẫu bổ sung,"khách đặt 15 nồi cơm điện, giao trong 5 phút",High,Pending
+1161,Mẫu bổ sung,sau 3 giờ giao 19 tủ hồ sơ,High,Pending
+1162,Mẫu bổ sung,giao 16 chuột 30 phút nữa,High,Pending
+1163,Mẫu bổ sung,ngay lập tức gửi cho anh 11 áo đồng phục,High,Pending
+1164,Mẫu bổ sung,30 phút nữa giao cho thầy 6 chuột,High,Pending
+1165,Mẫu bổ sung,"khách đặt 16 màn hình, giao 15 phút nữa",High,Pending
+1166,Mẫu bổ sung,trong 8 giờ giao cho thầy 18 laptop,High,Pending
+1167,Mẫu bổ sung,giao 11 màn hình sau 1 phút,High,Pending
+1168,Mẫu bổ sung,giao 13 đèn bàn 1 giờ nữa,High,Pending
+1169,Mẫu bổ sung,12 giờ nữa giao cho thầy 1 áo đồng phục,High,Pending
+1170,Mẫu bổ sung,cần 14 laptop ít phút nữa,High,Pending
+1171,Mẫu bổ sung,giao cho chị một cái máy khoan sau 6 giờ,High,Pending
+1172,Mẫu bổ sung,"khách đặt 15 bàn làm việc, giao trong 1 ngày",High,Pending
+1173,Mẫu bổ sung,chốc nữa giao 9 bình nước,High,Pending
+1174,Mẫu bổ sung,sau 3 giờ gửi cho anh 15 nồi cơm điện,High,Pending
+1175,Mẫu bổ sung,giao 1 áo đồng phục ngay sau đó,High,Pending
+1176,Mẫu bổ sung,"khách đặt 6 màn hình, giao trong hôm nay",High,Pending
+1177,Mẫu bổ sung,giao cho chị một cái máy in trong giây lát,High,Pending
+1178,Mẫu bổ sung,một lát nữa giao cho thầy 4 quạt đứng,High,Pending
+1179,Mẫu bổ sung,"khách đặt 5 quạt đứng, giao trong 15 phút",High,Pending
+1180,Mẫu bổ sung,giao cho chị một cái tủ hồ sơ sau 2 giờ,High,Pending
+1181,Mẫu bổ sung,cần 8 quạt đứng một lúc nữa,High,Pending
+1182,Mẫu bổ sung,cần 7 nồi cơm điện 1 giờ nữa,High,Pending
+1183,Mẫu bổ sung,"khách đặt 5 đèn bàn, giao trong 24 giờ",High,Pending
+1184,Mẫu bổ sung,sau 12 giờ gửi cho anh 14 chuột,High,Pending
+1185,Mẫu bổ sung,trong 20 phút gửi cho anh 1 màn hình,High,Pending
+1186,Mẫu bổ sung,sau 3 giờ giao cho thầy 19 máy khoan,High,Pending
+1187,Mẫu bổ sung,6 giờ nữa giao cho thầy 5 quạt đứng,High,Pending
+1188,Mẫu bổ sung,cần 12 chuột 12 giờ nữa,High,Pending
+1189,Mẫu bổ sung,cần 15 nồi cơm điện sau 1 phút,High,Pending
+1190,Mẫu bổ sung,ngay sau đó giao cho thầy 7 hộp khẩu trang,High,Pending
+1191,Mẫu bổ sung,giao cho chị một cái thùng giấy A4 30 phút nữa,High,Pending
+1192,Mẫu bổ sung,giao 11 hộp khẩu trang sau 1 giờ,High,Pending
+1193,Mẫu bổ sung,"khách đặt 13 tủ hồ sơ, giao chút nữa",High,Pending
+1194,Mẫu bổ sung,cần 2 ghế văn phòng sau 12 giờ,High,Pending
+1195,Mẫu bổ sung,giao cho chị một cái đèn bàn gấp,High,Pending
+1196,Mẫu bổ sung,3 giờ nữa giao cho thầy 15 máy in,High,Pending
+1197,Mẫu bổ sung,cần 1 hộp khẩu trang một lúc nữa,High,Pending
+1198,Mẫu bổ sung,cần 5 máy in sau 1 giờ,High,Pending
+1199,Mẫu bổ sung,10 phút nữa giao cho thầy 9 chuột,High,Pending
+1200,Mẫu bổ sung,"khách đặt 3 đèn bàn, giao sau 2 phút",High,Pending
+1201,Mẫu bổ sung,trong 45 phút giao cho thầy 18 tủ hồ sơ,High,Pending
+1202,Mẫu bổ sung,"khách đặt 16 đèn bàn, giao 12 giờ nữa",High,Pending
+1203,Mẫu bổ sung,giao 20 máy in ngay sau đó,High,Pending
+1204,Mẫu bổ sung,"khách đặt 10 thùng giấy A4, giao ngay bây giờ",High,Pending
+1205,Mẫu bổ sung,cần 4 bàn làm việc gấp,High,Pending
+1206,Mẫu bổ sung,cần 6 hộp khẩu trang trong 20 phút,High,Pending
+1207,Mẫu bổ sung,giao 2 chuột trong một ngày,High,Pending
+1208,Mẫu bổ sung,trong 3 giờ gửi cho anh 12 chuột,High,Pending
+1209,Mẫu bổ sung,30 phút nữa giao 8 bình nước,High,Pending
+1210,Mẫu bổ sung,giao cho chị một cái ghế văn phòng một tí nữa,High,Pending
+1211,Mẫu bổ sung,giao 20 đèn bàn 2 phút nữa,High,Pending
+1212,Mẫu bổ sung,giao cho chị một cái quạt đứng một lúc nữa,High,Pending
+1213,Mẫu bổ sung,càng sớm càng tốt giao 15 áo đồng phục,High,Pending
+1214,Mẫu bổ sung,cần 9 áo đồng phục trong hôm nay,High,Pending
+1215,Mẫu bổ sung,trong 10 phút giao cho thầy 15 nồi cơm điện,High,Pending
+1216,Mẫu bổ sung,"khách đặt 18 ghế văn phòng, giao trong 2 giờ",High,Pending
+1217,Mẫu bổ sung,cần 12 máy khoan trong 20 phút,High,Pending
+1218,Mẫu bổ sung,"khách đặt 14 hộp khẩu trang, giao càng sớm càng tốt",High,Pending
+1219,Mẫu bổ sung,cần 10 thùng giấy A4 5 phút nữa,High,Pending
+1220,Mẫu bổ sung,ngay sau đó giao cho thầy 16 máy in,High,Pending
+1221,Mẫu bổ sung,cần 19 chuột trong 15 phút,High,Pending
+1222,Mẫu bổ sung,"khách đặt 10 laptop, giao 10 phút nữa",High,Pending
+1223,Mẫu bổ sung,trong 1 ngày gửi cho anh 1 máy khoan,High,Pending
+1224,Mẫu bổ sung,giao cho chị một cái đèn bàn trong 10 phút,High,Pending
+1225,Mẫu bổ sung,sau 15 phút giao cho thầy 8 máy khoan,High,Pending
+1226,Mẫu bổ sung,càng sớm càng tốt giao 7 máy khoan,High,Pending
+1227,Mẫu bổ sung,"khách đặt 5 áo đồng phục, giao gấp",High,Pending
+1228,Mẫu bổ sung,"khách đặt 2 màn hình, giao trong 4 giờ",High,Pending
+1229,Mẫu bổ sung,giao 19 chuột chốc nữa,High,Pending
+1230,Mẫu bổ sung,giao 10 chuột trong 1 giờ,High,Pending
+1231,Mẫu bổ sung,12 giờ nữa giao 7 ghế văn phòng,High,Pending
+1232,Mẫu bổ sung,trong 2 phút gửi cho anh 17 bình nước,High,Pending
+1233,Mẫu bổ sung,sau 2 giờ giao cho thầy 6 màn hình,High,Pending
+1234,Mẫu bổ sung,sau 5 phút giao cho thầy 10 hộp khẩu trang,High,Pending
+1235,Mẫu bổ sung,trong 2 giờ giao cho thầy 4 quạt đứng,High,Pending
+1236,Mẫu bổ sung,10 phút nữa giao 8 đèn bàn,High,Pending
+1237,Mẫu bổ sung,ngay bây giờ giao cho thầy 18 chuột,High,Pending
+1238,Mẫu bổ sung,trong 1 phút giao cho thầy 13 laptop,High,Pending
+1239,Mẫu bổ sung,giao cho chị một cái quạt đứng 1 phút nữa,High,Pending
+1240,Mẫu bổ sung,"khách đặt 9 máy khoan, giao 2 phút nữa",High,Pending
+1241,Mẫu bổ sung,ngay sau đây giao cho thầy 12 máy in,High,Pending
+1242,Mẫu bổ sung,cần 1 máy khoan sau 1 phút,High,Pending
+1243,Mẫu bổ sung,giao cho chị một cái áo đồng phục trong 24 giờ,High,Pending
+1244,Mẫu bổ sung,"khách đặt 15 nồi cơm điện, giao trong 20 phút",High,Pending
+1245,Mẫu bổ sung,"khách đặt 14 máy in, giao một chốc nữa",High,Pending
+1246,Mẫu bổ sung,giao 2 màn hình sau 6 giờ,High,Pending
+1247,Mẫu bổ sung,giao 4 thùng giấy A4 6 giờ nữa,High,Pending
+1248,Mẫu bổ sung,1 phút nữa giao 13 quạt đứng,High,Pending
+1249,Mẫu bổ sung,"khách đặt 18 tủ hồ sơ, giao chút nữa",High,Pending
+1250,Mẫu bổ sung,cần 4 đèn bàn sau 3 giờ,High,Pending
+1251,Mẫu bổ sung,giao cho chị một cái màn hình sáng mai,High,Pending
+1252,Mẫu bổ sung,"khách đặt 12 thùng giấy A4, giao trong 4 giờ",High,Pending
+1253,Mẫu bổ sung,cần 8 đèn bàn sau 30 phút,High,Pending
+1254,Mẫu bổ sung,giao 12 bình nước sau 15 phút,High,Pending
+1255,Mẫu bổ sung,giao 13 màn hình ít phút nữa,High,Pending
+1256,Mẫu bổ sung,giao 15 máy in trong chốc lát,High,Pending
+1257,Mẫu bổ sung,"khách đặt 20 laptop, giao trong 1 ngày",High,Pending
+1258,Mẫu bổ sung,chốc nữa giao cho thầy 11 thùng giấy A4,High,Pending
+1259,Mẫu bổ sung,trong 24 giờ giao cho thầy 19 thùng giấy A4,High,Pending
+1260,Mẫu bổ sung,trong chốc lát giao cho thầy 18 thùng giấy A4,High,Pending
+1261,Mẫu bổ sung,một lúc nữa giao cho thầy 8 chuột,High,Pending
+1262,Mẫu bổ sung,trong 5 phút giao cho thầy 20 laptop,High,Pending
+1263,Mẫu bổ sung,12 giờ nữa giao cho thầy 5 ghế văn phòng,High,Pending
+1264,Mẫu bổ sung,vào ngày mai gửi cho anh 6 máy in,High,Pending
+1265,Mẫu bổ sung,ngay sau đó giao 1 chuột,High,Pending
+1266,Mẫu bổ sung,giao cho chị một cái laptop một tí nữa,High,Pending
+1267,Mẫu bổ sung,trong 1 giờ gửi cho anh 2 ghế văn phòng,High,Pending
+1268,Mẫu bổ sung,cần 15 bàn làm việc sau 30 phút,High,Pending
+1269,Mẫu bổ sung,giao cho chị một cái máy in trong 6 giờ,High,Pending
+1270,Mẫu bổ sung,"khách đặt 17 màn hình, giao trong 8 giờ",High,Pending
+1271,Mẫu bổ sung,"khách đặt 1 laptop, giao sau 2 giờ",High,Pending
+1272,Mẫu bổ sung,ngay lập tức giao cho thầy 13 tủ hồ sơ,High,Pending
+1273,Mẫu bổ sung,cần 15 máy in trong 5 giờ,High,Pending
+1274,Mẫu bổ sung,trong 24 giờ gửi cho anh 20 ghế văn phòng,High,Pending
+1275,Mẫu bổ sung,sau 1 phút giao 9 máy khoan,High,Pending
+1276,Mẫu bổ sung,cần 20 bình nước trong 15 phút,High,Pending
+1277,Mẫu bổ sung,cần 17 máy khoan trong 3 giờ,High,Pending
+1278,Mẫu bổ sung,giao 4 đèn bàn trong chốc lát,High,Pending
+1279,Mẫu bổ sung,cần 15 nồi cơm điện ngay sau đây,High,Pending
+1280,Mẫu bổ sung,cần 11 đèn bàn trong 8 giờ,High,Pending
+1281,Mẫu bổ sung,cần 14 hộp khẩu trang gấp,High,Pending
+1282,Mẫu bổ sung,càng sớm càng tốt gửi cho anh 14 chuột,High,Pending
+1283,Mẫu bổ sung,sau 1 giờ gửi cho anh 5 áo đồng phục,High,Pending
+1284,Mẫu bổ sung,giao 3 đèn bàn trong 5 giờ,High,Pending
+1285,Mẫu bổ sung,giao 14 máy in 1 phút nữa,High,Pending
+1286,Mẫu bổ sung,trong một ngày giao cho thầy 5 bình nước,High,Pending
+1287,Mẫu bổ sung,giao cho chị một cái bình nước sau 2 phút,High,Pending
+1288,Mẫu bổ sung,"khách đặt 4 tủ hồ sơ, giao sau 15 phút",High,Pending
+1289,Mẫu bổ sung,trong 1 ngày giao cho thầy 14 đèn bàn,High,Pending
+1290,Mẫu bổ sung,sau 15 phút gửi cho anh 20 màn hình,High,Pending
+1291,Mẫu bổ sung,giao 19 bình nước trong chốc lát,High,Pending
+1292,Mẫu bổ sung,ngay lập tức giao 16 thùng giấy A4,High,Pending
+1293,Mẫu bổ sung,lát nữa gửi cho anh 18 chuột,High,Pending
+1294,Mẫu bổ sung,trong giây lát giao cho thầy 9 máy khoan,High,Pending
+1295,Mẫu bổ sung,vào ngày mai giao cho thầy 14 đèn bàn,High,Pending
+1296,Mẫu bổ sung,giao cho chị một cái laptop vài phút nữa,High,Pending
+1297,Mẫu bổ sung,sau 5 phút gửi cho anh 10 nồi cơm điện,High,Pending
+1298,Mẫu bổ sung,một lúc nữa gửi cho anh 1 ghế văn phòng,High,Pending
+1299,Mẫu bổ sung,giao cho chị một cái máy in một lúc nữa,High,Pending
+1300,Mẫu bổ sung,"khách đặt 1 máy in, giao 3 giờ nữa",High,Pending
+1301,Mẫu bổ sung,trong 8 giờ giao 13 tủ hồ sơ,High,Pending
+1302,Mẫu bổ sung,trong 30 phút gửi cho anh 6 chuột,High,Pending
+1303,Mẫu bổ sung,"khách đặt 11 bàn làm việc, giao trong 5 giờ",High,Pending
+1304,Mẫu bổ sung,giao 5 ghế văn phòng trong 1 ngày,High,Pending
+1305,Mẫu bổ sung,"khách đặt 3 màn hình, giao trong 4 giờ",High,Pending
+1306,Mẫu bổ sung,"khách đặt 14 quạt đứng, giao trong 4 giờ",High,Pending
+1307,Mẫu bổ sung,cần 9 thùng giấy A4 1 giờ nữa,High,Pending
+1308,Mẫu bổ sung,giao 12 tủ hồ sơ lát nữa,High,Pending
+1309,Mẫu bổ sung,3 giờ nữa gửi cho anh 19 quạt đứng,High,Pending
+1310,Mẫu bổ sung,"khách đặt 10 laptop, giao trong giây lát",High,Pending
+1311,Mẫu bổ sung,cần 20 laptop hôm nay,High,Pending
+1312,Mẫu bổ sung,một chốc nữa giao 10 thùng giấy A4,High,Pending
+1313,Mẫu bổ sung,sau 1 phút giao cho thầy 9 màn hình,High,Pending
+1314,Mẫu bổ sung,giao 1 quạt đứng trong 3 giờ,High,Pending
+1315,Mẫu bổ sung,6 giờ nữa giao 5 tủ hồ sơ,High,Pending
+1316,Mẫu bổ sung,"khách đặt 8 bình nước, giao sau 15 phút",High,Pending
+1317,Mẫu bổ sung,giao 13 đèn bàn chiều mai,High,Pending
+1318,Mẫu bổ sung,cần 1 quạt đứng trong 2 giờ,High,Pending
+1319,Mẫu bổ sung,trong 2 giờ giao cho thầy 11 máy khoan,High,Pending
+1320,Mẫu bổ sung,giao cho chị một cái hộp khẩu trang trong 1 giờ,High,Pending
+1321,Mẫu bổ sung,ngày mai gửi cho anh 4 tủ hồ sơ,High,Pending
+1322,Mẫu bổ sung,trong 8 giờ gửi cho anh 6 bàn làm việc,High,Pending
+1323,Mẫu bổ sung,trong 3 giờ giao cho thầy 12 máy in,High,Pending
+1324,Mẫu bổ sung,trong 3 giờ giao cho thầy 4 thùng giấy A4,High,Pending
+1325,Mẫu bổ sung,giao cho chị một cái bình nước trong 5 giờ,High,Pending
+1326,Mẫu bổ sung,cần 10 hộp khẩu trang sau 5 phút,High,Pending
+1327,Mẫu bổ sung,tí nữa giao 11 bàn làm việc,High,Pending
+1328,Mẫu bổ sung,giao 17 áo đồng phục lát nữa,High,Pending
+1329,Mẫu bổ sung,giao cho chị một cái thùng giấy A4 sau 10 phút,High,Pending
+1330,Mẫu bổ sung,ngay lập tức gửi cho anh 5 thùng giấy A4,High,Pending
+1331,Mẫu bổ sung,một tí nữa giao 9 thùng giấy A4,High,Pending
+1332,Mẫu bổ sung,giao cho chị một cái bàn làm việc trong 2 giờ,High,Pending
+1333,Mẫu bổ sung,trong 6 giờ giao 16 quạt đứng,High,Pending
+1334,Mẫu bổ sung,"khách đặt 19 áo đồng phục, giao sau 1 phút",High,Pending
+1335,Mẫu bổ sung,trong 4 giờ giao cho thầy 11 ghế văn phòng,High,Pending
+1336,Mẫu bổ sung,giao 16 quạt đứng trong 20 phút,High,Pending
+1337,Mẫu bổ sung,trong một ngày giao cho thầy 9 máy khoan,High,Pending
+1338,Mẫu bổ sung,trong 30 phút gửi cho anh 17 máy in,High,Pending
+1339,Mẫu bổ sung,cần 15 laptop trong một ngày,High,Pending
+1340,Mẫu bổ sung,ngay bây giờ gửi cho anh 10 máy in,High,Pending
+1341,Mẫu bổ sung,giao cho chị một cái bình nước 5 phút nữa,High,Pending
+1342,Mẫu bổ sung,cần 19 bình nước chiều mai,High,Pending
+1343,Mẫu bổ sung,cần 19 áo đồng phục ít phút nữa,High,Pending
+1344,Mẫu bổ sung,sau 12 giờ gửi cho anh 20 quạt đứng,High,Pending
+1345,Mẫu bổ sung,ngay lập tức giao 2 quạt đứng,High,Pending
+1346,Mẫu bổ sung,trong 5 giờ giao cho thầy 11 hộp khẩu trang,High,Pending
+1347,Mẫu bổ sung,giao cho chị một cái laptop sớm nhất có thể,High,Pending
+1348,Mẫu bổ sung,"khách đặt 15 quạt đứng, giao 3 giờ nữa",High,Pending
+1349,Mẫu bổ sung,giao cho chị một cái ghế văn phòng sau 30 phút,High,Pending
+1350,Mẫu bổ sung,30 phút nữa gửi cho anh 10 tủ hồ sơ,High,Pending
+1351,Mẫu bổ sung,trong 1 ngày giao cho thầy 11 áo đồng phục,High,Pending
+1352,Mẫu bổ sung,sau 2 phút giao cho thầy 11 máy in,High,Pending
+1353,Mẫu bổ sung,giao 18 áo đồng phục 5 phút nữa,High,Pending
+1354,Mẫu bổ sung,chút nữa gửi cho anh 9 hộp khẩu trang,High,Pending
+1355,Mẫu bổ sung,một lúc nữa gửi cho anh 3 máy khoan,High,Pending
+1356,Mẫu bổ sung,10 phút nữa gửi cho anh 10 áo đồng phục,High,Pending
+1357,Mẫu bổ sung,trong 5 giờ giao 20 hộp khẩu trang,High,Pending
+1358,Mẫu bổ sung,sau 2 phút gửi cho anh 18 tủ hồ sơ,High,Pending
+1359,Mẫu bổ sung,3 giờ nữa giao cho thầy 5 áo đồng phục,High,Pending
+1360,Mẫu bổ sung,giao 14 bình nước sau 30 phút,High,Pending
+1361,Mẫu bổ sung,giao 12 màn hình vài phút nữa,High,Pending
+1362,Mẫu bổ sung,sau 3 giờ giao 11 bàn làm việc,High,Pending
+1363,Mẫu bổ sung,chút nữa giao 8 ghế văn phòng,High,Pending
+1364,Mẫu bổ sung,giao 10 đèn bàn gấp,High,Pending
+1365,Mẫu bổ sung,giao cho chị một cái đèn bàn 3 giờ nữa,High,Pending
+1366,Mẫu bổ sung,giao 11 nồi cơm điện chốc nữa,High,Pending
+1367,Mẫu bổ sung,giao cho chị một cái ghế văn phòng một chút nữa,High,Pending
+1368,Mẫu bổ sung,tí nữa giao 20 bàn làm việc,High,Pending
+1369,Mẫu bổ sung,"khách đặt 15 laptop, giao 30 phút nữa",High,Pending
+1370,Mẫu bổ sung,trong 10 phút gửi cho anh 8 quạt đứng,High,Pending
+1371,Mẫu bổ sung,6 giờ nữa giao cho thầy 15 thùng giấy A4,High,Pending
+1372,Mẫu bổ sung,sau 1 giờ giao 10 bàn làm việc,High,Pending
+1373,Mẫu bổ sung,trong 4 giờ giao cho thầy 7 chuột,High,Pending
+1374,Mẫu bổ sung,cần 10 bàn làm việc 2 phút nữa,High,Pending
+1375,Mẫu bổ sung,giao cho chị một cái tủ hồ sơ một chút nữa,High,Pending
+1376,Mẫu bổ sung,một chốc nữa giao cho thầy 7 bàn làm việc,High,Pending
+1377,Mẫu bổ sung,sau 2 giờ giao cho thầy 9 laptop,High,Pending
+1378,Mẫu bổ sung,ngay lập tức giao cho thầy 12 bình nước,High,Pending
+1379,Mẫu bổ sung,"khách đặt 17 đèn bàn, giao một lát nữa",High,Pending
+1380,Mẫu bổ sung,một chút nữa gửi cho anh 3 bàn làm việc,High,Pending
+1381,Mẫu bổ sung,1 giờ nữa gửi cho anh 15 nồi cơm điện,High,Pending
+1382,Mẫu bổ sung,trong giây lát giao 14 máy in,High,Pending
+1383,Mẫu bổ sung,sau 10 phút giao cho thầy 15 nồi cơm điện,High,Pending
+1384,Mẫu bổ sung,giao 14 laptop 10 phút nữa,High,Pending
+1385,Mẫu bổ sung,giao cho chị một cái thùng giấy A4 5 phút nữa,High,Pending
+1386,Mẫu bổ sung,giao 12 thùng giấy A4 vào ngày mai,High,Pending
+1387,Mẫu bổ sung,sau 2 phút gửi cho anh 4 đèn bàn,High,Pending
+1388,Mẫu bổ sung,sáng mai giao cho thầy 5 ghế văn phòng,High,Pending
+1389,Mẫu bổ sung,một chốc nữa gửi cho anh 16 hộp khẩu trang,High,Pending
+1390,Mẫu bổ sung,hôm nay giao cho thầy 16 quạt đứng,High,Pending
+1391,Mẫu bổ sung,giao 1 màn hình trong chốc lát,High,Pending
+1392,Mẫu bổ sung,3 giờ nữa giao cho thầy 5 bình nước,High,Pending
+1393,Mẫu bổ sung,cần 4 bàn làm việc trong 10 phút,High,Pending
+1394,Mẫu bổ sung,trong 1 ngày giao 10 máy in,High,Pending
+1395,Mẫu bổ sung,trong 8 giờ giao 14 áo đồng phục,High,Pending
+1396,Mẫu bổ sung,giao 4 đèn bàn sau 6 giờ,High,Pending
+1397,Mẫu bổ sung,giao cho chị một cái laptop 1 giờ nữa,High,Pending
+1398,Mẫu bổ sung,giao cho chị một cái hộp khẩu trang một lúc nữa,High,Pending
+1399,Mẫu bổ sung,sau 15 phút gửi cho anh 14 laptop,High,Pending
+1400,Mẫu bổ sung,vài phút nữa giao 19 tủ hồ sơ,High,Pending
+1401,Mẫu bổ sung,"khách đặt 3 bình nước, giao sau bốn ngày",Medium,Pending
+1402,Mẫu bổ sung,giao 17 bình nước ba ngày nữa,Medium,Pending
+1403,Mẫu bổ sung,trong 2 ngày giao cho thầy 17 bình nước,Medium,Pending
+1404,Mẫu bổ sung,cần 16 laptop 2 ngày nữa,Medium,Pending
+1405,Mẫu bổ sung,trong 2 ngày gửi cho anh 9 hộp khẩu trang,Medium,Pending
+1406,Mẫu bổ sung,sau hai ngày gửi cho anh 3 chuột,Medium,Pending
+1407,Mẫu bổ sung,"khách đặt 4 bàn làm việc, giao ngày kia",Medium,Pending
+1408,Mẫu bổ sung,"khách đặt 11 ghế văn phòng, giao sau 2 ngày",Medium,Pending
+1409,Mẫu bổ sung,sau 4 ngày gửi cho anh 18 chuột,Medium,Pending
+1410,Mẫu bổ sung,hai ngày nữa giao cho thầy 15 hộp khẩu trang,Medium,Pending
+1411,Mẫu bổ sung,"khách đặt 6 bàn làm việc, giao trong 4 ngày",Medium,Pending
+1412,Mẫu bổ sung,giao 15 laptop sau ba ngày,Medium,Pending
+1413,Mẫu bổ sung,trong hai ngày giao 2 bàn làm việc,Medium,Pending
+1414,Mẫu bổ sung,giao 11 nồi cơm điện sau ba ngày,Medium,Pending
+1415,Mẫu bổ sung,giao cho chị một cái đèn bàn bốn ngày nữa,Medium,Pending
+1416,Mẫu bổ sung,cần 9 laptop trong hai ngày,Medium,Pending
+1417,Mẫu bổ sung,sau 2 ngày gửi cho anh 12 đèn bàn,Medium,Pending
+1418,Mẫu bổ sung,sau 3 ngày giao cho thầy 11 màn hình,Medium,Pending
+1419,Mẫu bổ sung,2 ngày nữa giao cho thầy 12 tủ hồ sơ,Medium,Pending
+1420,Mẫu bổ sung,"khách đặt 15 nồi cơm điện, giao 2 ngày nữa",Medium,Pending
+1421,Mẫu bổ sung,hai ngày nữa gửi cho anh 6 quạt đứng,Medium,Pending
+1422,Mẫu bổ sung,trong 3 ngày gửi cho anh 17 màn hình,Medium,Pending
+1423,Mẫu bổ sung,"khách đặt 14 máy in, giao 3 ngày nữa",Medium,Pending
+1424,Mẫu bổ sung,giao cho chị một cái bình nước sau ba ngày,Medium,Pending
+1425,Mẫu bổ sung,trong bốn ngày gửi cho anh 4 máy in,Medium,Pending
+1426,Mẫu bổ sung,"khách đặt 10 màn hình, giao 4 ngày nữa",Medium,Pending
+1427,Mẫu bổ sung,giao cho chị một cái ghế văn phòng 4 ngày nữa,Medium,Pending
+1428,Mẫu bổ sung,sau bốn ngày gửi cho anh 15 laptop,Medium,Pending
+1429,Mẫu bổ sung,giao cho chị một cái màn hình sau 2 ngày,Medium,Pending
+1430,Mẫu bổ sung,giao 13 chuột ba ngày nữa,Medium,Pending
+1431,Mẫu bổ sung,trong 4 ngày giao cho thầy 6 laptop,Medium,Pending
+1432,Mẫu bổ sung,4 ngày nữa giao cho thầy 20 áo đồng phục,Medium,Pending
+1433,Mẫu bổ sung,giao 5 máy in sau hai ngày,Medium,Pending
+1434,Mẫu bổ sung,2 ngày nữa giao cho thầy 12 chuột,Medium,Pending
+1435,Mẫu bổ sung,giao cho chị một cái máy khoan trong 4 ngày,Medium,Pending
+1436,Mẫu bổ sung,"khách đặt 15 chuột, giao sau bốn ngày",Medium,Pending
+1437,Mẫu bổ sung,cần 3 máy khoan trong 4 ngày,Medium,Pending
+1438,Mẫu bổ sung,giao cho chị một cái tủ hồ sơ trong bốn ngày,Medium,Pending
+1439,Mẫu bổ sung,"khách đặt 9 thùng giấy A4, giao sau 3 ngày",Medium,Pending
+1440,Mẫu bổ sung,giao 6 quạt đứng ba ngày nữa,Medium,Pending
+1441,Mẫu bổ sung,cần 18 máy in trong ba ngày,Medium,Pending
+1442,Mẫu bổ sung,4 ngày nữa giao cho thầy 9 hộp khẩu trang,Medium,Pending
+1443,Mẫu bổ sung,hai ngày nữa giao 20 màn hình,Medium,Pending
+1444,Mẫu bổ sung,trong 3 ngày giao 4 ghế văn phòng,Medium,Pending
+1445,Mẫu bổ sung,cần 6 nồi cơm điện 4 ngày nữa,Medium,Pending
+1446,Mẫu bổ sung,giao 11 áo đồng phục sau bốn ngày,Medium,Pending
+1447,Mẫu bổ sung,"khách đặt 3 bình nước, giao bốn ngày nữa",Medium,Pending
+1448,Mẫu bổ sung,sau 4 ngày gửi cho anh 10 đèn bàn,Medium,Pending
+1449,Mẫu bổ sung,"khách đặt 6 bàn làm việc, giao sau bốn ngày",Medium,Pending
+1450,Mẫu bổ sung,giao cho chị một cái máy in trong hai ngày,Medium,Pending
+1451,Mẫu bổ sung,hai ngày nữa giao cho thầy 5 thùng giấy A4,Medium,Pending
+1452,Mẫu bổ sung,giao 12 bình nước ngày kia,Medium,Pending
+1453,Mẫu bổ sung,bốn ngày nữa gửi cho anh 15 bàn làm việc,Medium,Pending
+1454,Mẫu bổ sung,trong 3 ngày giao 20 nồi cơm điện,Medium,Pending
+1455,Mẫu bổ sung,giao 10 tủ hồ sơ hai ngày nữa,Medium,Pending
+1456,Mẫu bổ sung,giao cho chị một cái bàn làm việc 3 ngày nữa,Medium,Pending
+1457,Mẫu bổ sung,trong 4 ngày giao cho thầy 19 máy in,Medium,Pending
+1458,Mẫu bổ sung,4 ngày nữa gửi cho anh 3 quạt đứng,Medium,Pending
+1459,Mẫu bổ sung,"khách đặt 17 chuột, giao trong 4 ngày",Medium,Pending
+1460,Mẫu bổ sung,ngày kia giao cho thầy 18 áo đồng phục,Medium,Pending
+1461,Mẫu bổ sung,ba ngày nữa giao 5 tủ hồ sơ,Medium,Pending
+1462,Mẫu bổ sung,sau 3 ngày giao cho thầy 2 đèn bàn,Medium,Pending
+1463,Mẫu bổ sung,giao cho chị một cái màn hình sau 4 ngày,Medium,Pending
+1464,Mẫu bổ sung,sau hai ngày giao 11 nồi cơm điện,Medium,Pending
+1465,Mẫu bổ sung,sau ba ngày gửi cho anh 17 nồi cơm điện,Medium,Pending
+1466,Mẫu bổ sung,trong hai ngày giao cho thầy 3 màn hình,Medium,Pending
+1467,Mẫu bổ sung,"khách đặt 18 màn hình, giao trong 4 ngày",Medium,Pending
+1468,Mẫu bổ sung,"khách đặt 10 máy khoan, giao bốn ngày nữa",Medium,Pending
+1469,Mẫu bổ sung,giao 17 áo đồng phục sau 4 ngày,Medium,Pending
+1470,Mẫu bổ sung,giao cho chị một cái ghế văn phòng sau 4 ngày,Medium,Pending
+1471,Mẫu bổ sung,"khách đặt 20 hộp khẩu trang, giao vào ngày mốt",Medium,Pending
+1472,Mẫu bổ sung,trong 2 ngày gửi cho anh 19 laptop,Medium,Pending
+1473,Mẫu bổ sung,giao 2 áo đồng phục ngày kia,Medium,Pending
+1474,Mẫu bổ sung,ngày kia gửi cho anh 7 bàn làm việc,Medium,Pending
+1475,Mẫu bổ sung,cần 20 áo đồng phục trong 2 ngày,Medium,Pending
+1476,Mẫu bổ sung,cần 18 màn hình sau ba ngày,Medium,Pending
+1477,Mẫu bổ sung,cần 8 bàn làm việc 2 ngày nữa,Medium,Pending
+1478,Mẫu bổ sung,sau 2 ngày gửi cho anh 15 máy in,Medium,Pending
+1479,Mẫu bổ sung,hai ngày nữa giao 15 tủ hồ sơ,Medium,Pending
+1480,Mẫu bổ sung,cần 7 chuột vào ngày mốt,Medium,Pending
+1481,Mẫu bổ sung,trong bốn ngày giao 11 đèn bàn,Medium,Pending
+1482,Mẫu bổ sung,"khách đặt 12 tủ hồ sơ, giao trong 4 ngày",Medium,Pending
+1483,Mẫu bổ sung,bốn ngày nữa giao cho thầy 12 bình nước,Medium,Pending
+1484,Mẫu bổ sung,giao 11 thùng giấy A4 4 ngày nữa,Medium,Pending
+1485,Mẫu bổ sung,giao 9 quạt đứng sau hai ngày,Medium,Pending
+1486,Mẫu bổ sung,sau ba ngày giao 4 laptop,Medium,Pending
+1487,Mẫu bổ sung,cần 20 tủ hồ sơ sau hai ngày,Medium,Pending
+1488,Mẫu bổ sung,trong bốn ngày giao cho thầy 6 đèn bàn,Medium,Pending
+1489,Mẫu bổ sung,giao cho chị một cái thùng giấy A4 sau 4 ngày,Medium,Pending
+1490,Mẫu bổ sung,cần 17 quạt đứng hai ngày nữa,Medium,Pending
+1491,Mẫu bổ sung,trong 3 ngày gửi cho anh 16 laptop,Medium,Pending
+1492,Mẫu bổ sung,cần 17 quạt đứng sau hai ngày,Medium,Pending
+1493,Mẫu bổ sung,sau 2 ngày giao 19 chuột,Medium,Pending
+1494,Mẫu bổ sung,giao 10 quạt đứng vào ngày mốt,Medium,Pending
+1495,Mẫu bổ sung,bốn ngày nữa giao cho thầy 16 màn hình,Medium,Pending
+1496,Mẫu bổ sung,giao 4 tủ hồ sơ trong 4 ngày,Medium,Pending
+1497,Mẫu bổ sung,2 ngày nữa gửi cho anh 12 bàn làm việc,Medium,Pending
+1498,Mẫu bổ sung,sau 2 ngày gửi cho anh 2 tủ hồ sơ,Medium,Pending
+1499,Mẫu bổ sung,giao cho chị một cái thùng giấy A4 sau bốn ngày,Medium,Pending
+1500,Mẫu bổ sung,giao cho chị một cái máy in 2 ngày nữa,Medium,Pending
+1501,Mẫu bổ sung,giao cho chị một cái bàn làm việc bốn ngày nữa,Medium,Pending
+1502,Mẫu bổ sung,vào ngày mốt gửi cho anh 20 áo đồng phục,Medium,Pending
+1503,Mẫu bổ sung,giao 5 máy in 2 ngày nữa,Medium,Pending
+1504,Mẫu bổ sung,sau bốn ngày gửi cho anh 11 bình nước,Medium,Pending
+1505,Mẫu bổ sung,vào ngày mốt giao cho thầy 5 thùng giấy A4,Medium,Pending
+1506,Mẫu bổ sung,giao cho chị một cái bình nước sau 2 ngày,Medium,Pending
+1507,Mẫu bổ sung,giao 2 ghế văn phòng trong bốn ngày,Medium,Pending
+1508,Mẫu bổ sung,4 ngày nữa giao cho thầy 16 bình nước,Medium,Pending
+1509,Mẫu bổ sung,ba ngày nữa giao 20 nồi cơm điện,Medium,Pending
+1510,Mẫu bổ sung,vào ngày mốt giao 11 nồi cơm điện,Medium,Pending
+1511,Mẫu bổ sung,vào ngày mốt gửi cho anh 6 tủ hồ sơ,Medium,Pending
+1512,Mẫu bổ sung,"khách đặt 10 máy khoan, giao trong bốn ngày",Medium,Pending
+1513,Mẫu bổ sung,giao cho chị một cái bình nước hai ngày nữa,Medium,Pending
+1514,Mẫu bổ sung,"khách đặt 19 màn hình, giao hai ngày nữa",Medium,Pending
+1515,Mẫu bổ sung,trong bốn ngày giao cho thầy 1 chuột,Medium,Pending
+1516,Mẫu bổ sung,"khách đặt 4 tủ hồ sơ, giao ngày kia",Medium,Pending
+1517,Mẫu bổ sung,hai ngày nữa gửi cho anh 1 máy khoan,Medium,Pending
+1518,Mẫu bổ sung,sau hai ngày gửi cho anh 19 máy khoan,Medium,Pending
+1519,Mẫu bổ sung,"khách đặt 2 máy khoan, giao hai ngày nữa",Medium,Pending
+1520,Mẫu bổ sung,vào ngày mốt giao 17 áo đồng phục,Medium,Pending
+1521,Mẫu bổ sung,sau hai ngày giao cho thầy 13 ghế văn phòng,Medium,Pending
+1522,Mẫu bổ sung,giao 19 hộp khẩu trang sau 3 ngày,Medium,Pending
+1523,Mẫu bổ sung,trong bốn ngày giao 1 quạt đứng,Medium,Pending
+1524,Mẫu bổ sung,cần 5 tủ hồ sơ trong hai ngày,Medium,Pending
+1525,Mẫu bổ sung,cần 17 bàn làm việc vào ngày mốt,Medium,Pending
+1526,Mẫu bổ sung,cần 2 hộp khẩu trang trong 4 ngày,Medium,Pending
+1527,Mẫu bổ sung,giao cho chị một cái bình nước trong bốn ngày,Medium,Pending
+1528,Mẫu bổ sung,"khách đặt 16 bình nước, giao 2 ngày nữa",Medium,Pending
+1529,Mẫu bổ sung,bốn ngày nữa gửi cho anh 6 quạt đứng,Medium,Pending
+1530,Mẫu bổ sung,trong ba ngày gửi cho anh 18 chuột,Medium,Pending
+1531,Mẫu bổ sung,giao cho chị một cái thùng giấy A4 sau hai ngày,Medium,Pending
+1532,Mẫu bổ sung,sau hai ngày gửi cho anh 18 màn hình,Medium,Pending
+1533,Mẫu bổ sung,trong hai ngày gửi cho anh 10 hộp khẩu trang,Medium,Pending
+1534,Mẫu bổ sung,"khách đặt 16 chuột, giao hai ngày nữa",Medium,Pending
+1535,Mẫu bổ sung,trong ba ngày gửi cho anh 18 nồi cơm điện,Medium,Pending
+1536,Mẫu bổ sung,bốn ngày nữa gửi cho anh 4 máy khoan,Medium,Pending
+1537,Mẫu bổ sung,cần 13 đèn bàn sau bốn ngày,Medium,Pending
+1538,Mẫu bổ sung,sau 2 ngày giao cho thầy 5 màn hình,Medium,Pending
+1539,Mẫu bổ sung,4 ngày nữa gửi cho anh 3 chuột,Medium,Pending
+1540,Mẫu bổ sung,"khách đặt 9 hộp khẩu trang, giao hai ngày nữa",Medium,Pending
+1541,Mẫu bổ sung,bốn ngày nữa giao 7 đèn bàn,Medium,Pending
+1542,Mẫu bổ sung,trong ba ngày gửi cho anh 18 hộp khẩu trang,Medium,Pending
+1543,Mẫu bổ sung,ngày kia giao 4 máy khoan,Medium,Pending
+1544,Mẫu bổ sung,ba ngày nữa giao 8 laptop,Medium,Pending
+1545,Mẫu bổ sung,sau 3 ngày giao 8 laptop,Medium,Pending
+1546,Mẫu bổ sung,cần 11 hộp khẩu trang hai ngày nữa,Medium,Pending
+1547,Mẫu bổ sung,giao 5 laptop bốn ngày nữa,Medium,Pending
+1548,Mẫu bổ sung,hai ngày nữa giao 14 áo đồng phục,Medium,Pending
+1549,Mẫu bổ sung,cần 7 bàn làm việc sau ba ngày,Medium,Pending
+1550,Mẫu bổ sung,sau 2 ngày gửi cho anh 10 áo đồng phục,Medium,Pending
+1551,Mẫu bổ sung,ngày kia giao cho thầy 3 áo đồng phục,Medium,Pending
+1552,Mẫu bổ sung,sau 2 ngày giao 18 hộp khẩu trang,Medium,Pending
+1553,Mẫu bổ sung,sau 4 ngày giao 14 nồi cơm điện,Medium,Pending
+1554,Mẫu bổ sung,giao 13 bàn làm việc hai ngày nữa,Medium,Pending
+1555,Mẫu bổ sung,sau 2 ngày giao 10 nồi cơm điện,Medium,Pending
+1556,Mẫu bổ sung,giao 10 máy khoan vào ngày mốt,Medium,Pending
+1557,Mẫu bổ sung,giao 11 màn hình 4 ngày nữa,Medium,Pending
+1558,Mẫu bổ sung,"khách đặt 18 bình nước, giao hai ngày nữa",Medium,Pending
+1559,Mẫu bổ sung,trong ba ngày giao 17 quạt đứng,Medium,Pending
+1560,Mẫu bổ sung,sau 4 ngày giao 4 chuột,Medium,Pending
+1561,Mẫu bổ sung,"khách đặt 15 áo đồng phục, giao trong ba ngày",Medium,Pending
+1562,Mẫu bổ sung,"khách đặt 6 laptop, giao trong bốn ngày",Medium,Pending
+1563,Mẫu bổ sung,trong hai ngày giao cho thầy 10 máy khoan,Medium,Pending
+1564,Mẫu bổ sung,2 ngày nữa giao 20 đèn bàn,Medium,Pending
+1565,Mẫu bổ sung,trong bốn ngày giao cho thầy 14 bình nước,Medium,Pending
+1566,Mẫu bổ sung,giao 13 áo đồng phục sau 3 ngày,Medium,Pending
+1567,Mẫu bổ sung,trong bốn ngày giao 5 quạt đứng,Medium,Pending
+1568,Mẫu bổ sung,2 ngày nữa giao 1 màn hình,Medium,Pending
+1569,Mẫu bổ sung,trong ba ngày giao 15 bàn làm việc,Medium,Pending
+1570,Mẫu bổ sung,ngày kia gửi cho anh 10 máy khoan,Medium,Pending
+1571,Mẫu bổ sung,giao 9 áo đồng phục sau bốn ngày,Medium,Pending
+1572,Mẫu bổ sung,"khách đặt 8 laptop, giao sau 3 ngày",Medium,Pending
+1573,Mẫu bổ sung,cần 10 ghế văn phòng 2 ngày nữa,Medium,Pending
+1574,Mẫu bổ sung,"khách đặt 17 nồi cơm điện, giao sau ba ngày",Medium,Pending
+1575,Mẫu bổ sung,"khách đặt 4 áo đồng phục, giao sau ba ngày",Medium,Pending
+1576,Mẫu bổ sung,sau hai ngày gửi cho anh 20 thùng giấy A4,Medium,Pending
+1577,Mẫu bổ sung,4 ngày nữa giao 16 ghế văn phòng,Medium,Pending
+1578,Mẫu bổ sung,"khách đặt 20 chuột, giao 3 ngày nữa",Medium,Pending
+1579,Mẫu bổ sung,"khách đặt 18 nồi cơm điện, giao hai ngày nữa",Medium,Pending
+1580,Mẫu bổ sung,trong hai ngày giao cho thầy 18 bàn làm việc,Medium,Pending
+1581,Mẫu bổ sung,vào ngày mốt giao cho thầy 8 áo đồng phục,Medium,Pending
+1582,Mẫu bổ sung,4 ngày nữa giao cho thầy 3 bình nước,Medium,Pending
+1583,Mẫu bổ sung,giao cho chị một cái máy in ngày kia,Medium,Pending
+1584,Mẫu bổ sung,giao 2 đèn bàn bốn ngày nữa,Medium,Pending
+1585,Mẫu bổ sung,giao cho chị một cái máy khoan bốn ngày nữa,Medium,Pending
+1586,Mẫu bổ sung,ba ngày nữa giao 6 chuột,Medium,Pending
+1587,Mẫu bổ sung,cần 4 áo đồng phục trong hai ngày,Medium,Pending
+1588,Mẫu bổ sung,"khách đặt 19 quạt đứng, giao trong 3 ngày",Medium,Pending
+1589,Mẫu bổ sung,giao cho chị một cái bàn làm việc sau 2 ngày,Medium,Pending
+1590,Mẫu bổ sung,cần 5 bình nước 3 ngày nữa,Medium,Pending
+1591,Mẫu bổ sung,cần 19 laptop bốn ngày nữa,Medium,Pending
+1592,Mẫu bổ sung,cần 10 hộp khẩu trang trong 2 ngày,Medium,Pending
+1593,Mẫu bổ sung,cần 9 đèn bàn trong 2 ngày,Medium,Pending
+1594,Mẫu bổ sung,"khách đặt 7 máy khoan, giao trong 3 ngày",Medium,Pending
+1595,Mẫu bổ sung,giao 14 chuột trong 3 ngày,Medium,Pending
+1596,Mẫu bổ sung,giao cho chị một cái nồi cơm điện trong 3 ngày,Medium,Pending
+1597,Mẫu bổ sung,cần 2 màn hình 3 ngày nữa,Medium,Pending
+1598,Mẫu bổ sung,3 ngày nữa giao 5 bàn làm việc,Medium,Pending
+1599,Mẫu bổ sung,2 ngày nữa gửi cho anh 13 quạt đứng,Medium,Pending
+1600,Mẫu bổ sung,cần 3 áo đồng phục bốn ngày nữa,Medium,Pending
+1601,Mẫu bổ sung,sau 4 ngày giao 12 máy in,Medium,Pending
+1602,Mẫu bổ sung,giao cho chị một cái bình nước trong 4 ngày,Medium,Pending
+1603,Mẫu bổ sung,"khách đặt 8 đèn bàn, giao trong 2 ngày",Medium,Pending
+1604,Mẫu bổ sung,4 ngày nữa giao cho thầy 1 màn hình,Medium,Pending
+1605,Mẫu bổ sung,"khách đặt 18 tủ hồ sơ, giao bốn ngày nữa",Medium,Pending
+1606,Mẫu bổ sung,cần 8 thùng giấy A4 4 ngày nữa,Medium,Pending
+1607,Mẫu bổ sung,trong hai ngày gửi cho anh 5 màn hình,Medium,Pending
+1608,Mẫu bổ sung,"khách đặt 4 laptop, giao 3 ngày nữa",Medium,Pending
+1609,Mẫu bổ sung,giao cho chị một cái thùng giấy A4 trong hai ngày,Medium,Pending
+1610,Mẫu bổ sung,giao 4 máy khoan sau 2 ngày,Medium,Pending
+1611,Mẫu bổ sung,cần 20 áo đồng phục sau 2 ngày,Medium,Pending
+1612,Mẫu bổ sung,4 ngày nữa giao 2 tủ hồ sơ,Medium,Pending
+1613,Mẫu bổ sung,sau 2 ngày giao 18 thùng giấy A4,Medium,Pending
+1614,Mẫu bổ sung,sau hai ngày giao 17 màn hình,Medium,Pending
+1615,Mẫu bổ sung,ngày kia giao cho thầy 19 chuột,Medium,Pending
+1616,Mẫu bổ sung,giao cho chị một cái thùng giấy A4 sau ba ngày,Medium,Pending
+1617,Mẫu bổ sung,3 ngày nữa giao 17 thùng giấy A4,Medium,Pending
+1618,Mẫu bổ sung,bốn ngày nữa gửi cho anh 9 laptop,Medium,Pending
+1619,Mẫu bổ sung,giao cho chị một cái áo đồng phục 3 ngày nữa,Medium,Pending
+1620,Mẫu bổ sung,giao cho chị một cái laptop sau bốn ngày,Medium,Pending
+1621,Mẫu bổ sung,"khách đặt 13 bàn làm việc, giao ba ngày nữa",Medium,Pending
+1622,Mẫu bổ sung,trong 4 ngày gửi cho anh 14 tủ hồ sơ,Medium,Pending
+1623,Mẫu bổ sung,bốn ngày nữa gửi cho anh 13 ghế văn phòng,Medium,Pending
+1624,Mẫu bổ sung,cần 8 đèn bàn sau hai ngày,Medium,Pending
+1625,Mẫu bổ sung,4 ngày nữa gửi cho anh 5 bàn làm việc,Medium,Pending
+1626,Mẫu bổ sung,giao 18 tủ hồ sơ 3 ngày nữa,Medium,Pending
+1627,Mẫu bổ sung,giao cho chị một cái ghế văn phòng 2 ngày nữa,Medium,Pending
+1628,Mẫu bổ sung,trong bốn ngày giao 9 thùng giấy A4,Medium,Pending
+1629,Mẫu bổ sung,"khách đặt 3 nồi cơm điện, giao 4 ngày nữa",Medium,Pending
+1630,Mẫu bổ sung,bốn ngày nữa giao cho thầy 12 máy in,Medium,Pending
+1631,Mẫu bổ sung,"khách đặt 7 laptop, giao trong ba ngày",Medium,Pending
+1632,Mẫu bổ sung,cần 20 máy khoan sau 2 ngày,Medium,Pending
+1633,Mẫu bổ sung,ngày kia giao cho thầy 3 thùng giấy A4,Medium,Pending
+1634,Mẫu bổ sung,"khách đặt 18 thùng giấy A4, giao hai ngày nữa",Medium,Pending
+1635,Mẫu bổ sung,trong 2 ngày giao 11 màn hình,Medium,Pending
+1636,Mẫu bổ sung,sau 3 ngày giao 7 hộp khẩu trang,Medium,Pending
+1637,Mẫu bổ sung,"khách đặt 16 nồi cơm điện, giao sau hai ngày",Medium,Pending
+1638,Mẫu bổ sung,"khách đặt 20 hộp khẩu trang, giao trong hai ngày",Medium,Pending
+1639,Mẫu bổ sung,cần 8 bình nước trong bốn ngày,Medium,Pending
+1640,Mẫu bổ sung,4 ngày nữa giao cho thầy 10 tủ hồ sơ,Medium,Pending
+1641,Mẫu bổ sung,giao cho chị một cái màn hình trong ba ngày,Medium,Pending
+1642,Mẫu bổ sung,hai ngày nữa gửi cho anh 17 nồi cơm điện,Medium,Pending
+1643,Mẫu bổ sung,cần 4 bàn làm việc hai ngày nữa,Medium,Pending
+1644,Mẫu bổ sung,trong hai ngày giao cho thầy 11 nồi cơm điện,Medium,Pending
+1645,Mẫu bổ sung,sau 2 ngày gửi cho anh 11 tủ hồ sơ,Medium,Pending
+1646,Mẫu bổ sung,giao cho chị một cái hộp khẩu trang trong 4 ngày,Medium,Pending
+1647,Mẫu bổ sung,giao 9 bình nước ngày kia,Medium,Pending
+1648,Mẫu bổ sung,giao cho chị một cái màn hình trong 4 ngày,Medium,Pending
+1649,Mẫu bổ sung,2 ngày nữa giao 11 thùng giấy A4,Medium,Pending
+1650,Mẫu bổ sung,giao cho chị một cái quạt đứng bốn ngày nữa,Medium,Pending
+1651,Mẫu bổ sung,"khách đặt 11 màn hình, giao hai ngày nữa",Medium,Pending
+1652,Mẫu bổ sung,"khách đặt 16 quạt đứng, giao sau 4 ngày",Medium,Pending
+1653,Mẫu bổ sung,"khách đặt 12 ghế văn phòng, giao trong 4 ngày",Medium,Pending
+1654,Mẫu bổ sung,"khách đặt 18 quạt đứng, giao sau 4 ngày",Medium,Pending
+1655,Mẫu bổ sung,sau 2 ngày giao cho thầy 3 đèn bàn,Medium,Pending
+1656,Mẫu bổ sung,trong 4 ngày giao cho thầy 1 tủ hồ sơ,Medium,Pending
+1657,Mẫu bổ sung,trong 4 ngày giao cho thầy 8 máy in,Medium,Pending
+1658,Mẫu bổ sung,giao 7 bình nước 4 ngày nữa,Medium,Pending
+1659,Mẫu bổ sung,vào ngày mốt gửi cho anh 2 máy khoan,Medium,Pending
+1660,Mẫu bổ sung,cần 16 laptop trong 2 ngày,Medium,Pending
+1661,Mẫu bổ sung,giao cho chị một cái tủ hồ sơ trong 2 ngày,Medium,Pending
+1662,Mẫu bổ sung,giao 17 hộp khẩu trang trong ba ngày,Medium,Pending
+1663,Mẫu bổ sung,giao cho chị một cái laptop ba ngày nữa,Medium,Pending
+1664,Mẫu bổ sung,sau 4 ngày giao cho thầy 14 bàn làm việc,Medium,Pending
+1665,Mẫu bổ sung,giao 4 bình nước trong 4 ngày,Medium,Pending
+1666,Mẫu bổ sung,ba ngày nữa giao 7 máy khoan,Medium,Pending
+1667,Mẫu bổ sung,2 ngày nữa gửi cho anh 12 màn hình,Medium,Pending
+1668,Mẫu bổ sung,giao 12 tủ hồ sơ 4 ngày nữa,Medium,Pending
+1669,Mẫu bổ sung,giao cho chị một cái hộp khẩu trang sau hai ngày,Medium,Pending
+1670,Mẫu bổ sung,sau 2 ngày gửi cho anh 3 áo đồng phục,Medium,Pending
+1671,Mẫu bổ sung,giao 13 tủ hồ sơ 2 ngày nữa,Medium,Pending
+1672,Mẫu bổ sung,giao cho chị một cái laptop trong 2 ngày,Medium,Pending
+1673,Mẫu bổ sung,"khách đặt 6 máy in, giao hai ngày nữa",Medium,Pending
+1674,Mẫu bổ sung,trong bốn ngày giao cho thầy 14 áo đồng phục,Medium,Pending
+1675,Mẫu bổ sung,giao cho chị một cái nồi cơm điện ba ngày nữa,Medium,Pending
+1676,Mẫu bổ sung,giao 8 thùng giấy A4 ngày kia,Medium,Pending
+1677,Mẫu bổ sung,cần 9 laptop trong 3 ngày,Medium,Pending
+1678,Mẫu bổ sung,"khách đặt 9 nồi cơm điện, giao bốn ngày nữa",Medium,Pending
+1679,Mẫu bổ sung,giao cho chị một cái ghế văn phòng trong bốn ngày,Medium,Pending
+1680,Mẫu bổ sung,giao 7 máy khoan trong 4 ngày,Medium,Pending
+1681,Mẫu bổ sung,trong 3 ngày giao cho thầy 13 nồi cơm điện,Medium,Pending
+1682,Mẫu bổ sung,sau hai ngày gửi cho anh 6 máy khoan,Medium,Pending
+1683,Mẫu bổ sung,giao cho chị một cái áo đồng phục bốn ngày nữa,Medium,Pending
+1684,Mẫu bổ sung,trong 4 ngày gửi cho anh 13 bàn làm việc,Medium,Pending
+1685,Mẫu bổ sung,sau bốn ngày giao cho thầy 3 bình nước,Medium,Pending
+1686,Mẫu bổ sung,giao 4 tủ hồ sơ sau hai ngày,Medium,Pending
+1687,Mẫu bổ sung,vào ngày mốt giao cho thầy 3 chuột,Medium,Pending
+1688,Mẫu bổ sung,2 ngày nữa giao cho thầy 20 máy khoan,Medium,Pending
+1689,Mẫu bổ sung,trong ba ngày giao cho thầy 11 laptop,Medium,Pending
+1690,Mẫu bổ sung,sau hai ngày giao cho thầy 15 quạt đứng,Medium,Pending
+1691,Mẫu bổ sung,3 ngày nữa gửi cho anh 18 tủ hồ sơ,Medium,Pending
+1692,Mẫu bổ sung,2 ngày nữa giao 19 áo đồng phục,Medium,Pending
+1693,Mẫu bổ sung,giao 20 màn hình sau hai ngày,Medium,Pending
+1694,Mẫu bổ sung,"khách đặt 3 máy in, giao trong ba ngày",Medium,Pending
+1695,Mẫu bổ sung,trong 4 ngày giao 13 hộp khẩu trang,Medium,Pending
+1696,Mẫu bổ sung,"khách đặt 13 chuột, giao sau bốn ngày",Medium,Pending
+1697,Mẫu bổ sung,giao 3 laptop sau ba ngày,Medium,Pending
+1698,Mẫu bổ sung,cần 12 bàn làm việc trong ba ngày,Medium,Pending
+1699,Mẫu bổ sung,giao 5 máy in sau 4 ngày,Medium,Pending
+1700,Mẫu bổ sung,cần 15 bình nước bốn ngày nữa,Medium,Pending
+1701,Mẫu bổ sung,giao cho chị một cái máy in trong 2 ngày,Medium,Pending
+1702,Mẫu bổ sung,giao 12 bình nước trong 3 ngày,Medium,Pending
+1703,Mẫu bổ sung,giao cho chị một cái bàn làm việc trong bốn ngày,Medium,Pending
+1704,Mẫu bổ sung,sau ba ngày giao cho thầy 13 laptop,Medium,Pending
+1705,Mẫu bổ sung,cần 13 bàn làm việc trong 3 ngày,Medium,Pending
+1706,Mẫu bổ sung,"khách đặt 18 nồi cơm điện, giao sau hai ngày",Medium,Pending
+1707,Mẫu bổ sung,sau ba ngày giao 5 màn hình,Medium,Pending
+1708,Mẫu bổ sung,trong 3 ngày gửi cho anh 16 ghế văn phòng,Medium,Pending
+1709,Mẫu bổ sung,3 ngày nữa giao 14 màn hình,Medium,Pending
+1710,Mẫu bổ sung,trong 3 ngày gửi cho anh 16 bàn làm việc,Medium,Pending
+1711,Mẫu bổ sung,hai ngày nữa gửi cho anh 9 thùng giấy A4,Medium,Pending
+1712,Mẫu bổ sung,giao cho chị một cái thùng giấy A4 4 ngày nữa,Medium,Pending
+1713,Mẫu bổ sung,giao 5 màn hình trong 2 ngày,Medium,Pending
+1714,Mẫu bổ sung,cần 11 đèn bàn vào ngày mốt,Medium,Pending
+1715,Mẫu bổ sung,cần 11 quạt đứng trong bốn ngày,Medium,Pending
+1716,Mẫu bổ sung,cần 20 ghế văn phòng sau ba ngày,Medium,Pending
+1717,Mẫu bổ sung,trong hai ngày gửi cho anh 20 hộp khẩu trang,Medium,Pending
+1718,Mẫu bổ sung,cần 11 ghế văn phòng 2 ngày nữa,Medium,Pending
+1719,Mẫu bổ sung,hai ngày nữa gửi cho anh 10 hộp khẩu trang,Medium,Pending
+1720,Mẫu bổ sung,giao cho chị một cái chuột 2 ngày nữa,Medium,Pending
+1721,Mẫu bổ sung,sau 3 ngày gửi cho anh 13 chuột,Medium,Pending
+1722,Mẫu bổ sung,4 ngày nữa giao 18 laptop,Medium,Pending
+1723,Mẫu bổ sung,"khách đặt 7 quạt đứng, giao sau ba ngày",Medium,Pending
+1724,Mẫu bổ sung,3 ngày nữa giao cho thầy 3 đèn bàn,Medium,Pending
+1725,Mẫu bổ sung,"khách đặt 16 ghế văn phòng, giao sau ba ngày",Medium,Pending
+1726,Mẫu bổ sung,trong 4 ngày giao 9 áo đồng phục,Medium,Pending
+1727,Mẫu bổ sung,"khách đặt 14 bàn làm việc, giao 2 ngày nữa",Medium,Pending
+1728,Mẫu bổ sung,giao 15 máy khoan hai ngày nữa,Medium,Pending
+1729,Mẫu bổ sung,giao cho chị một cái bình nước ba ngày nữa,Medium,Pending
+1730,Mẫu bổ sung,sau 2 ngày giao cho thầy 14 bình nước,Medium,Pending
+1731,Mẫu bổ sung,bốn ngày nữa giao cho thầy 12 hộp khẩu trang,Medium,Pending
+1732,Mẫu bổ sung,giao cho chị một cái máy in sau hai ngày,Medium,Pending
+1733,Mẫu bổ sung,"khách đặt 12 ghế văn phòng, giao vào ngày mốt",Medium,Pending
+1734,Mẫu bổ sung,giao 19 áo đồng phục 2 ngày nữa,Medium,Pending
+1735,Mẫu bổ sung,3 ngày nữa giao cho thầy 11 bàn làm việc,Medium,Pending
+1736,Mẫu bổ sung,giao 1 máy in trong ba ngày,Medium,Pending
+1737,Mẫu bổ sung,ba ngày nữa giao 17 hộp khẩu trang,Medium,Pending
+1738,Mẫu bổ sung,giao cho chị một cái hộp khẩu trang ngày kia,Medium,Pending
+1739,Mẫu bổ sung,2 ngày nữa giao 15 chuột,Medium,Pending
+1740,Mẫu bổ sung,cần 19 hộp khẩu trang ba ngày nữa,Medium,Pending
+1741,Mẫu bổ sung,hai ngày nữa giao 12 laptop,Medium,Pending
+1742,Mẫu bổ sung,giao 10 tủ hồ sơ trong 3 ngày,Medium,Pending
+1743,Mẫu bổ sung,giao 5 chuột sau ba ngày,Medium,Pending
+1744,Mẫu bổ sung,trong hai ngày gửi cho anh 15 bàn làm việc,Medium,Pending
+1745,Mẫu bổ sung,giao cho chị một cái chuột hai ngày nữa,Medium,Pending
+1746,Mẫu bổ sung,giao 15 hộp khẩu trang 4 ngày nữa,Medium,Pending
+1747,Mẫu bổ sung,sau 2 ngày gửi cho anh 3 màn hình,Medium,Pending
+1748,Mẫu bổ sung,trong bốn ngày giao cho thầy 4 laptop,Medium,Pending
+1749,Mẫu bổ sung,"khách đặt 4 áo đồng phục, giao sau 4 ngày",Medium,Pending
+1750,Mẫu bổ sung,"khách đặt 8 bình nước, giao sau 4 ngày",Medium,Pending
+1751,Mẫu bổ sung,giao cho chị một cái chuột bốn ngày nữa,Medium,Pending
+1752,Mẫu bổ sung,cần 15 thùng giấy A4 2 ngày nữa,Medium,Pending
+1753,Mẫu bổ sung,"khách đặt 6 ghế văn phòng, giao 3 ngày nữa",Medium,Pending
+1754,Mẫu bổ sung,cần 1 hộp khẩu trang vào ngày mốt,Medium,Pending
+1755,Mẫu bổ sung,3 ngày nữa giao 15 máy khoan,Medium,Pending
+1756,Mẫu bổ sung,cần 1 hộp khẩu trang trong hai ngày,Medium,Pending
+1757,Mẫu bổ sung,trong 3 ngày giao 9 bàn làm việc,Medium,Pending
+1758,Mẫu bổ sung,trong hai ngày giao 12 chuột,Medium,Pending
+1759,Mẫu bổ sung,cần 4 màn hình hai ngày nữa,Medium,Pending
+1760,Mẫu bổ sung,giao cho chị một cái máy khoan 2 ngày nữa,Medium,Pending
+1761,Mẫu bổ sung,giao cho chị một cái máy khoan sau 3 ngày,Medium,Pending
+1762,Mẫu bổ sung,4 ngày nữa gửi cho anh 12 đèn bàn,Medium,Pending
+1763,Mẫu bổ sung,giao cho chị một cái đèn bàn sau ba ngày,Medium,Pending
+1764,Mẫu bổ sung,giao cho chị một cái máy in trong 4 ngày,Medium,Pending
+1765,Mẫu bổ sung,sau ba ngày gửi cho anh 4 thùng giấy A4,Medium,Pending
+1766,Mẫu bổ sung,giao 6 chuột trong 4 ngày,Medium,Pending
+1767,Mẫu bổ sung,giao cho chị một cái tủ hồ sơ vào ngày mốt,Medium,Pending
+1768,Mẫu bổ sung,3 ngày nữa giao 19 tủ hồ sơ,Medium,Pending
+1769,Mẫu bổ sung,bốn ngày nữa giao 16 áo đồng phục,Medium,Pending
+1770,Mẫu bổ sung,"khách đặt 6 bình nước, giao sau 4 ngày",Medium,Pending
+1771,Mẫu bổ sung,cần 10 ghế văn phòng sau 4 ngày,Medium,Pending
+1772,Mẫu bổ sung,sau 2 ngày gửi cho anh 15 máy khoan,Medium,Pending
+1773,Mẫu bổ sung,hai ngày nữa giao cho thầy 12 laptop,Medium,Pending
+1774,Mẫu bổ sung,2 ngày nữa giao 7 đèn bàn,Medium,Pending
+1775,Mẫu bổ sung,giao cho chị một cái áo đồng phục hai ngày nữa,Medium,Pending
+1776,Mẫu bổ sung,cần 16 tủ hồ sơ 4 ngày nữa,Medium,Pending
+1777,Mẫu bổ sung,cần 6 máy in ngày kia,Medium,Pending
+1778,Mẫu bổ sung,giao 8 màn hình sau 2 ngày,Medium,Pending
+1779,Mẫu bổ sung,sau ba ngày gửi cho anh 8 bình nước,Medium,Pending
+1780,Mẫu bổ sung,hai ngày nữa giao 15 máy khoan,Medium,Pending
+1781,Mẫu bổ sung,giao 9 bàn làm việc bốn ngày nữa,Medium,Pending
+1782,Mẫu bổ sung,sau 2 ngày giao cho thầy 12 bình nước,Medium,Pending
+1783,Mẫu bổ sung,trong hai ngày giao cho thầy 15 bình nước,Medium,Pending
+1784,Mẫu bổ sung,cần 4 hộp khẩu trang sau hai ngày,Medium,Pending
+1785,Mẫu bổ sung,trong ba ngày gửi cho anh 2 quạt đứng,Medium,Pending
+1786,Mẫu bổ sung,sau 3 ngày gửi cho anh 3 quạt đứng,Medium,Pending
+1787,Mẫu bổ sung,ngày kia giao cho thầy 8 thùng giấy A4,Medium,Pending
+1788,Mẫu bổ sung,"khách đặt 12 đèn bàn, giao vào ngày mốt",Medium,Pending
+1789,Mẫu bổ sung,"khách đặt 14 ghế văn phòng, giao vào ngày mốt",Medium,Pending
+1790,Mẫu bổ sung,trong hai ngày giao 7 đèn bàn,Medium,Pending
+1791,Mẫu bổ sung,sau bốn ngày giao cho thầy 2 máy khoan,Medium,Pending
+1792,Mẫu bổ sung,sau ba ngày giao 11 hộp khẩu trang,Medium,Pending
+1793,Mẫu bổ sung,ba ngày nữa gửi cho anh 19 màn hình,Medium,Pending
+1794,Mẫu bổ sung,"khách đặt 4 ghế văn phòng, giao 3 ngày nữa",Medium,Pending
+1795,Mẫu bổ sung,giao 9 đèn bàn trong 4 ngày,Medium,Pending
+1796,Mẫu bổ sung,"khách đặt 5 thùng giấy A4, giao trong 4 ngày",Medium,Pending
+1797,Mẫu bổ sung,"khách đặt 11 đèn bàn, giao sau hai ngày",Medium,Pending
+1798,Mẫu bổ sung,trong 4 ngày giao cho thầy 13 quạt đứng,Medium,Pending
+1799,Mẫu bổ sung,cần 15 máy in trong 3 ngày,Medium,Pending
+1800,Mẫu bổ sung,cần 17 hộp khẩu trang trong ba ngày,Medium,Pending
+1801,Mẫu bổ sung,"khách đặt 12 quạt đứng, giao hai ngày nữa",Medium,Pending
+1802,Mẫu bổ sung,trong 3 ngày gửi cho anh 19 laptop,Medium,Pending
+1803,Mẫu bổ sung,"khách đặt 15 áo đồng phục, giao sau bốn ngày",Medium,Pending
+1804,Mẫu bổ sung,bốn ngày nữa giao cho thầy 3 bàn làm việc,Medium,Pending
+1805,Mẫu bổ sung,cần 7 tủ hồ sơ trong hai ngày,Medium,Pending
+1806,Mẫu bổ sung,cần 9 chuột sau ba ngày,Medium,Pending
+1807,Mẫu bổ sung,trong 4 ngày gửi cho anh 18 máy khoan,Medium,Pending
+1808,Mẫu bổ sung,"khách đặt 2 laptop, giao sau 3 ngày",Medium,Pending
+1809,Mẫu bổ sung,"khách đặt 15 laptop, giao sau 3 ngày",Medium,Pending
+1810,Mẫu bổ sung,4 ngày nữa giao cho thầy 6 quạt đứng,Medium,Pending
+1811,Mẫu bổ sung,giao 14 thùng giấy A4 trong 4 ngày,Medium,Pending
+1812,Mẫu bổ sung,"khách đặt 10 ghế văn phòng, giao trong ba ngày",Medium,Pending
+1813,Mẫu bổ sung,giao 12 màn hình trong 3 ngày,Medium,Pending
+1814,Mẫu bổ sung,2 ngày nữa gửi cho anh 6 laptop,Medium,Pending
+1815,Mẫu bổ sung,"khách đặt 10 hộp khẩu trang, giao sau hai ngày",Medium,Pending
+1816,Mẫu bổ sung,cần 3 hộp khẩu trang sau 3 ngày,Medium,Pending
+1817,Mẫu bổ sung,giao 7 quạt đứng trong 3 ngày,Medium,Pending
+1818,Mẫu bổ sung,ba ngày nữa giao 19 thùng giấy A4,Medium,Pending
+1819,Mẫu bổ sung,"khách đặt 15 laptop, giao trong 2 ngày",Medium,Pending
+1820,Mẫu bổ sung,"khách đặt 11 đèn bàn, giao sau 3 ngày",Medium,Pending
+1821,Mẫu bổ sung,trong 4 ngày giao cho thầy 14 hộp khẩu trang,Medium,Pending
+1822,Mẫu bổ sung,cần 3 thùng giấy A4 2 ngày nữa,Medium,Pending
+1823,Mẫu bổ sung,giao 4 máy in trong bốn ngày,Medium,Pending
+1824,Mẫu bổ sung,2 ngày nữa gửi cho anh 10 ghế văn phòng,Medium,Pending
+1825,Mẫu bổ sung,trong 4 ngày giao cho thầy 5 áo đồng phục,Medium,Pending
+1826,Mẫu bổ sung,giao 17 máy khoan trong 2 ngày,Medium,Pending
+1827,Mẫu bổ sung,giao cho chị một cái quạt đứng sau bốn ngày,Medium,Pending
+1828,Mẫu bổ sung,"khách đặt 7 áo đồng phục, giao trong 4 ngày",Medium,Pending
+1829,Mẫu bổ sung,cần 20 áo đồng phục 4 ngày nữa,Medium,Pending
+1830,Mẫu bổ sung,sau 3 ngày giao cho thầy 7 máy in,Medium,Pending
+1831,Mẫu bổ sung,2 ngày nữa giao 4 máy khoan,Medium,Pending
+1832,Mẫu bổ sung,trong 4 ngày gửi cho anh 14 chuột,Medium,Pending
+1833,Mẫu bổ sung,trong 3 ngày giao 9 áo đồng phục,Medium,Pending
+1834,Mẫu bổ sung,vào ngày mốt giao 18 máy khoan,Medium,Pending
+1835,Mẫu bổ sung,"khách đặt 20 màn hình, giao trong 2 ngày",Medium,Pending
+1836,Mẫu bổ sung,ba ngày nữa giao cho thầy 10 thùng giấy A4,Medium,Pending
+1837,Mẫu bổ sung,giao cho chị một cái thùng giấy A4 2 ngày nữa,Medium,Pending
+1838,Mẫu bổ sung,sau hai ngày gửi cho anh 2 bàn làm việc,Medium,Pending
+1839,Mẫu bổ sung,cần 13 máy in sau hai ngày,Medium,Pending
+1840,Mẫu bổ sung,cần 20 máy in ba ngày nữa,Medium,Pending
+1841,Mẫu bổ sung,giao 12 nồi cơm điện trong bốn ngày,Medium,Pending
+1842,Mẫu bổ sung,ngày kia giao 13 đèn bàn,Medium,Pending
+1843,Mẫu bổ sung,cần 12 bình nước sau 4 ngày,Medium,Pending
+1844,Mẫu bổ sung,trong 3 ngày giao cho thầy 16 bàn làm việc,Medium,Pending
+1845,Mẫu bổ sung,giao 19 máy in trong 2 ngày,Medium,Pending
+1846,Mẫu bổ sung,sau 2 ngày gửi cho anh 7 laptop,Medium,Pending
+1847,Mẫu bổ sung,sau ba ngày giao cho thầy 13 bình nước,Medium,Pending
+1848,Mẫu bổ sung,"khách đặt 17 bàn làm việc, giao 3 ngày nữa",Medium,Pending
+1849,Mẫu bổ sung,cần 13 máy in bốn ngày nữa,Medium,Pending
+1850,Mẫu bổ sung,giao cho chị một cái ghế văn phòng trong ba ngày,Medium,Pending
+1851,Mẫu bổ sung,giao 10 máy in ba ngày nữa,Medium,Pending
+1852,Mẫu bổ sung,trong bốn ngày giao 5 bình nước,Medium,Pending
+1853,Mẫu bổ sung,cần 19 áo đồng phục trong 3 ngày,Medium,Pending
+1854,Mẫu bổ sung,sau hai ngày gửi cho anh 14 hộp khẩu trang,Medium,Pending
+1855,Mẫu bổ sung,giao 8 máy in 3 ngày nữa,Medium,Pending
+1856,Mẫu bổ sung,giao 15 máy khoan vào ngày mốt,Medium,Pending
+1857,Mẫu bổ sung,giao 10 áo đồng phục sau 4 ngày,Medium,Pending
+1858,Mẫu bổ sung,giao 1 hộp khẩu trang trong 4 ngày,Medium,Pending
+1859,Mẫu bổ sung,"khách đặt 1 ghế văn phòng, giao hai ngày nữa",Medium,Pending
+1860,Mẫu bổ sung,trong ba ngày gửi cho anh 17 bình nước,Medium,Pending
+1861,Mẫu bổ sung,trong ba ngày giao 12 ghế văn phòng,Medium,Pending
+1862,Mẫu bổ sung,"khách đặt 4 bàn làm việc, giao trong 2 ngày",Medium,Pending
+1863,Mẫu bổ sung,ba ngày nữa gửi cho anh 14 màn hình,Medium,Pending
+1864,Mẫu bổ sung,giao 9 hộp khẩu trang ngày kia,Medium,Pending
+1865,Mẫu bổ sung,"khách đặt 3 quạt đứng, giao 4 ngày nữa",Medium,Pending
+1866,Mẫu bổ sung,giao cho chị một cái laptop hai ngày nữa,Medium,Pending
+1867,Mẫu bổ sung,sau bốn ngày giao cho thầy 19 ghế văn phòng,Medium,Pending
+1868,Mẫu bổ sung,sau 3 ngày giao 9 bàn làm việc,Medium,Pending
+1869,Mẫu bổ sung,giao cho chị một cái thùng giấy A4 ba ngày nữa,Medium,Pending
+1870,Mẫu bổ sung,giao 2 đèn bàn trong 2 ngày,Medium,Pending
+1871,Mẫu bổ sung,sau bốn ngày giao 2 quạt đứng,Medium,Pending
+1872,Mẫu bổ sung,cần 5 ghế văn phòng sau 2 ngày,Medium,Pending
+1873,Mẫu bổ sung,giao cho chị một cái thùng giấy A4 trong bốn ngày,Medium,Pending
+1874,Mẫu bổ sung,trong bốn ngày giao 14 nồi cơm điện,Medium,Pending
+1875,Mẫu bổ sung,sau bốn ngày gửi cho anh 3 máy khoan,Medium,Pending
+1876,Mẫu bổ sung,giao 17 áo đồng phục sau 2 ngày,Medium,Pending
+1877,Mẫu bổ sung,ba ngày nữa giao 8 bàn làm việc,Medium,Pending
+1878,Mẫu bổ sung,giao 13 máy in 4 ngày nữa,Medium,Pending
+1879,Mẫu bổ sung,sau ba ngày giao cho thầy 10 bàn làm việc,Medium,Pending
+1880,Mẫu bổ sung,4 ngày nữa gửi cho anh 3 bình nước,Medium,Pending
+1881,Mẫu bổ sung,giao 12 thùng giấy A4 sau ba ngày,Medium,Pending
+1882,Mẫu bổ sung,giao cho chị một cái hộp khẩu trang vào ngày mốt,Medium,Pending
+1883,Mẫu bổ sung,ngày kia giao 15 chuột,Medium,Pending
+1884,Mẫu bổ sung,cần 7 hộp khẩu trang bốn ngày nữa,Medium,Pending
+1885,Mẫu bổ sung,trong 2 ngày giao cho thầy 8 ghế văn phòng,Medium,Pending
+1886,Mẫu bổ sung,cần 1 thùng giấy A4 bốn ngày nữa,Medium,Pending
+1887,Mẫu bổ sung,trong 2 ngày gửi cho anh 1 chuột,Medium,Pending
+1888,Mẫu bổ sung,sau ba ngày giao cho thầy 13 đèn bàn,Medium,Pending
+1889,Mẫu bổ sung,giao 7 bình nước sau hai ngày,Medium,Pending
+1890,Mẫu bổ sung,cần 16 laptop trong 4 ngày,Medium,Pending
+1891,Mẫu bổ sung,"khách đặt 9 máy in, giao sau 2 ngày",Medium,Pending
+1892,Mẫu bổ sung,sau bốn ngày giao 17 tủ hồ sơ,Medium,Pending
+1893,Mẫu bổ sung,cần 3 máy khoan sau 3 ngày,Medium,Pending
+1894,Mẫu bổ sung,giao cho chị một cái áo đồng phục 2 ngày nữa,Medium,Pending
+1895,Mẫu bổ sung,giao 19 máy khoan sau 2 ngày,Medium,Pending
+1896,Mẫu bổ sung,cần 5 thùng giấy A4 sau ba ngày,Medium,Pending
+1897,Mẫu bổ sung,2 ngày nữa gửi cho anh 11 nồi cơm điện,Medium,Pending
+1898,Mẫu bổ sung,"khách đặt 11 chuột, giao 4 ngày nữa",Medium,Pending
+1899,Mẫu bổ sung,trong hai ngày gửi cho anh 8 máy in,Medium,Pending
+1900,Mẫu bổ sung,trong 4 ngày giao 19 máy in,Medium,Pending
+1901,Mẫu bổ sung,giao 6 quạt đứng cuối tháng sau,Low,Pending
+1902,Mẫu bổ sung,trong 1 tuần gửi cho anh 14 máy in,Low,Pending
+1903,Mẫu bổ sung,25 ngày nữa gửi cho anh 7 quạt đứng,Low,Pending
+1904,Mẫu bổ sung,cần 9 đèn bàn trong 20 ngày,Low,Pending
+1905,Mẫu bổ sung,giao 6 bàn làm việc 24 ngày nữa,Low,Pending
+1906,Mẫu bổ sung,sau bảy ngày giao cho thầy 20 laptop,Low,Pending
+1907,Mẫu bổ sung,sau 16 ngày giao cho thầy 11 ghế văn phòng,Low,Pending
+1908,Mẫu bổ sung,"khách đặt 8 chuột, giao tháng sau",Low,Pending
+1909,Mẫu bổ sung,giao cho chị một cái áo đồng phục 23 ngày nữa,Low,Pending
+1910,Mẫu bổ sung,tháng tới gửi cho anh 6 laptop,Low,Pending
+1911,Mẫu bổ sung,1 tháng nữa giao cho thầy 15 bình nước,Low,Pending
+1912,Mẫu bổ sung,trong 18 ngày giao 4 quạt đứng,Low,Pending
+1913,Mẫu bổ sung,sau 6 ngày giao cho thầy 5 máy in,Low,Pending
+1914,Mẫu bổ sung,giao 8 ghế văn phòng trong 30 ngày,Low,Pending
+1915,Mẫu bổ sung,sau 15 ngày giao cho thầy 13 chuột,Low,Pending
+1916,Mẫu bổ sung,giao cho chị một cái màn hình sau 14 ngày,Low,Pending
+1917,Mẫu bổ sung,giao 3 thùng giấy A4 vào tháng sau,Low,Pending
+1918,Mẫu bổ sung,năm ngày nữa giao cho thầy 5 máy in,Low,Pending
+1919,Mẫu bổ sung,giao 2 quạt đứng trong 11 ngày,Low,Pending
+1920,Mẫu bổ sung,tháng sau giao 19 tủ hồ sơ,Low,Pending
+1921,Mẫu bổ sung,cần 1 tủ hồ sơ tuần sau,Low,Pending
+1922,Mẫu bổ sung,sau 28 ngày giao 12 thùng giấy A4,Low,Pending
+1923,Mẫu bổ sung,trong 24 ngày gửi cho anh 9 quạt đứng,Low,Pending
+1924,Mẫu bổ sung,giao 20 máy khoan 9 ngày nữa,Low,Pending
+1925,Mẫu bổ sung,"khách đặt 10 quạt đứng, giao trong 2 tuần",Low,Pending
+1926,Mẫu bổ sung,giao cho chị một cái laptop trong 16 ngày,Low,Pending
+1927,Mẫu bổ sung,1 tháng nữa gửi cho anh 13 ghế văn phòng,Low,Pending
+1928,Mẫu bổ sung,2 tuần nữa giao 17 thùng giấy A4,Low,Pending
+1929,Mẫu bổ sung,vào tháng sau giao cho thầy 1 tủ hồ sơ,Low,Pending
+1930,Mẫu bổ sung,cần 18 bàn làm việc vào tháng sau,Low,Pending
+1931,Mẫu bổ sung,29 ngày nữa gửi cho anh 19 bình nước,Low,Pending
+1932,Mẫu bổ sung,cần 9 ghế văn phòng trong 8 ngày,Low,Pending
+1933,Mẫu bổ sung,sau 8 ngày gửi cho anh 20 thùng giấy A4,Low,Pending
+1934,Mẫu bổ sung,tuần sau giao cho thầy 9 laptop,Low,Pending
+1935,Mẫu bổ sung,giao cho chị một cái bàn làm việc 6 ngày nữa,Low,Pending
+1936,Mẫu bổ sung,8 ngày nữa giao 4 thùng giấy A4,Low,Pending
+1937,Mẫu bổ sung,trong 12 ngày gửi cho anh 18 đèn bàn,Low,Pending
+1938,Mẫu bổ sung,vào tuần sau giao cho thầy 8 máy khoan,Low,Pending
+1939,Mẫu bổ sung,7 ngày nữa gửi cho anh 6 ghế văn phòng,Low,Pending
+1940,Mẫu bổ sung,giao cho chị một cái bàn làm việc vào tháng sau,Low,Pending
+1941,Mẫu bổ sung,giao cho chị một cái hộp khẩu trang tháng sau,Low,Pending
+1942,Mẫu bổ sung,giao cho chị một cái ghế văn phòng trong 29 ngày,Low,Pending
+1943,Mẫu bổ sung,26 ngày nữa giao cho thầy 16 bình nước,Low,Pending
+1944,Mẫu bổ sung,sau 16 ngày giao 16 laptop,Low,Pending
+1945,Mẫu bổ sung,giao 8 máy khoan trong mười ngày,Low,Pending
+1946,Mẫu bổ sung,giao 17 quạt đứng trong 5 ngày,Low,Pending
+1947,Mẫu bổ sung,sau 21 ngày gửi cho anh 20 thùng giấy A4,Low,Pending
+1948,Mẫu bổ sung,29 ngày nữa gửi cho anh 6 nồi cơm điện,Low,Pending
+1949,Mẫu bổ sung,giao 1 ghế văn phòng trong 23 ngày,Low,Pending
+1950,Mẫu bổ sung,tháng sau giao cho thầy 4 đèn bàn,Low,Pending
+1951,Mẫu bổ sung,2 tuần nữa giao cho thầy 12 máy in,Low,Pending
+1952,Mẫu bổ sung,"khách đặt 13 máy khoan, giao sau 17 ngày",Low,Pending
+1953,Mẫu bổ sung,trong 22 ngày gửi cho anh 10 chuột,Low,Pending
+1954,Mẫu bổ sung,vào tháng sau giao 14 bàn làm việc,Low,Pending
+1955,Mẫu bổ sung,"khách đặt 11 ghế văn phòng, giao vào tháng sau",Low,Pending
+1956,Mẫu bổ sung,trong 27 ngày giao 19 đèn bàn,Low,Pending
+1957,Mẫu bổ sung,cần 10 hộp khẩu trang 22 ngày nữa,Low,Pending
+1958,Mẫu bổ sung,trong 5 ngày giao 6 hộp khẩu trang,Low,Pending
+1959,Mẫu bổ sung,"khách đặt 19 tủ hồ sơ, giao trong 9 ngày",Low,Pending
+1960,Mẫu bổ sung,trong mười ngày giao 20 chuột,Low,Pending
+1961,Mẫu bổ sung,"khách đặt 19 máy in, giao trong 2 tuần",Low,Pending
+1962,Mẫu bổ sung,sau 14 ngày giao 11 hộp khẩu trang,Low,Pending
+1963,Mẫu bổ sung,trong 26 ngày giao 12 chuột,Low,Pending
+1964,Mẫu bổ sung,"khách đặt 3 đèn bàn, giao bảy ngày nữa",Low,Pending
+1965,Mẫu bổ sung,cần 1 màn hình sau năm ngày,Low,Pending
+1966,Mẫu bổ sung,12 ngày nữa giao 3 chuột,Low,Pending
+1967,Mẫu bổ sung,trong 5 ngày giao cho thầy 4 hộp khẩu trang,Low,Pending
+1968,Mẫu bổ sung,giao 13 quạt đứng 1 tháng nữa,Low,Pending
+1969,Mẫu bổ sung,1 tháng nữa giao 14 quạt đứng,Low,Pending
+1970,Mẫu bổ sung,sau 17 ngày gửi cho anh 18 tủ hồ sơ,Low,Pending
+1971,Mẫu bổ sung,sau mười ngày giao cho thầy 16 bàn làm việc,Low,Pending
+1972,Mẫu bổ sung,trong 9 ngày giao 15 máy in,Low,Pending
+1973,Mẫu bổ sung,13 ngày nữa gửi cho anh 1 chuột,Low,Pending
+1974,Mẫu bổ sung,giao 3 chuột sau 26 ngày,Low,Pending
+1975,Mẫu bổ sung,cần 6 hộp khẩu trang sau 14 ngày,Low,Pending
+1976,Mẫu bổ sung,giao cho chị một cái chuột tháng sau,Low,Pending
+1977,Mẫu bổ sung,"khách đặt 1 tủ hồ sơ, giao trong 26 ngày",Low,Pending
+1978,Mẫu bổ sung,giao cho chị một cái ghế văn phòng sau 11 ngày,Low,Pending
+1979,Mẫu bổ sung,giao 11 thùng giấy A4 trong 29 ngày,Low,Pending
+1980,Mẫu bổ sung,cần 18 hộp khẩu trang trong 2 tuần,Low,Pending
+1981,Mẫu bổ sung,7 ngày nữa gửi cho anh 10 màn hình,Low,Pending
+1982,Mẫu bổ sung,giao 2 tủ hồ sơ 1 tháng nữa,Low,Pending
+1983,Mẫu bổ sung,sau 11 ngày giao cho thầy 16 ghế văn phòng,Low,Pending
+1984,Mẫu bổ sung,trong 16 ngày gửi cho anh 1 tủ hồ sơ,Low,Pending
+1985,Mẫu bổ sung,sau 30 ngày gửi cho anh 20 quạt đứng,Low,Pending
+1986,Mẫu bổ sung,giao 1 thùng giấy A4 sau 26 ngày,Low,Pending
+1987,Mẫu bổ sung,"khách đặt 10 máy in, giao vào tuần sau",Low,Pending
+1988,Mẫu bổ sung,tháng sau giao cho thầy 4 màn hình,Low,Pending
+1989,Mẫu bổ sung,cần 16 nồi cơm điện 14 ngày nữa,Low,Pending
+1990,Mẫu bổ sung,giao 18 tủ hồ sơ sau 28 ngày,Low,Pending
+1991,Mẫu bổ sung,sau 28 ngày gửi cho anh 13 chuột,Low,Pending
+1992,Mẫu bổ sung,cần 2 màn hình tháng sau,Low,Pending
+1993,Mẫu bổ sung,cần 9 thùng giấy A4 15 ngày nữa,Low,Pending
+1994,Mẫu bổ sung,giao cho chị một cái ghế văn phòng trong 17 ngày,Low,Pending
+1995,Mẫu bổ sung,giao 12 bàn làm việc trong 2 tuần,Low,Pending
+1996,Mẫu bổ sung,cần 19 thùng giấy A4 cuối tháng sau,Low,Pending
+1997,Mẫu bổ sung,giao 13 đèn bàn tuần tới,Low,Pending
+1998,Mẫu bổ sung,cần 18 áo đồng phục vào tuần sau,Low,Pending
+1999,Mẫu bổ sung,giao cho chị một cái quạt đứng 23 ngày nữa,Low,Pending
+2000,Mẫu bổ sung,giao 13 nồi cơm điện trong 9 ngày,Low,Pending
+2001,Mẫu bổ sung,giao cho chị một cái nồi cơm điện vào tuần sau,Low,Pending
+2002,Mẫu bổ sung,sau 23 ngày giao cho thầy 19 áo đồng phục,Low,Pending
+2003,Mẫu bổ sung,giao 15 ghế văn phòng trong 26 ngày,Low,Pending
+2004,Mẫu bổ sung,trong 10 ngày giao 7 ghế văn phòng,Low,Pending
+2005,Mẫu bổ sung,cần 3 áo đồng phục tuần tới,Low,Pending
+2006,Mẫu bổ sung,13 ngày nữa giao 5 đèn bàn,Low,Pending
+2007,Mẫu bổ sung,vào tuần sau gửi cho anh 3 máy in,Low,Pending
+2008,Mẫu bổ sung,giao cho chị một cái bình nước 30 ngày nữa,Low,Pending
+2009,Mẫu bổ sung,2 tuần nữa giao cho thầy 9 bình nước,Low,Pending
+2010,Mẫu bổ sung,tuần tới giao cho thầy 1 bàn làm việc,Low,Pending
+2011,Mẫu bổ sung,2 tuần nữa giao cho thầy 14 máy in,Low,Pending
+2012,Mẫu bổ sung,sau 17 ngày giao 5 máy khoan,Low,Pending
+2013,Mẫu bổ sung,giao 19 bàn làm việc sau 17 ngày,Low,Pending
+2014,Mẫu bổ sung,trong 1 tuần giao cho thầy 10 đèn bàn,Low,Pending
+2015,Mẫu bổ sung,tuần sau gửi cho anh 14 màn hình,Low,Pending
+2016,Mẫu bổ sung,"khách đặt 16 máy khoan, giao vào tuần sau",Low,Pending
+2017,Mẫu bổ sung,giao 6 màn hình tháng tới,Low,Pending
+2018,Mẫu bổ sung,vào tháng sau giao 20 máy khoan,Low,Pending
+2019,Mẫu bổ sung,giao 13 nồi cơm điện năm ngày nữa,Low,Pending
+2020,Mẫu bổ sung,"khách đặt 8 laptop, giao vào tuần sau",Low,Pending
+2021,Mẫu bổ sung,mười ngày nữa gửi cho anh 12 laptop,Low,Pending
+2022,Mẫu bổ sung,18 ngày nữa giao cho thầy 10 màn hình,Low,Pending
+2023,Mẫu bổ sung,sau 17 ngày giao cho thầy 16 đèn bàn,Low,Pending
+2024,Mẫu bổ sung,23 ngày nữa giao cho thầy 8 ghế văn phòng,Low,Pending
+2025,Mẫu bổ sung,"khách đặt 15 bàn làm việc, giao 29 ngày nữa",Low,Pending
+2026,Mẫu bổ sung,trong 16 ngày gửi cho anh 14 máy khoan,Low,Pending
+2027,Mẫu bổ sung,trong 1 tuần giao 15 thùng giấy A4,Low,Pending
+2028,Mẫu bổ sung,"khách đặt 16 bàn làm việc, giao vào tuần sau",Low,Pending
+2029,Mẫu bổ sung,trong 12 ngày giao cho thầy 12 đèn bàn,Low,Pending
+2030,Mẫu bổ sung,giao cho chị một cái máy in 26 ngày nữa,Low,Pending
+2031,Mẫu bổ sung,"khách đặt 17 tủ hồ sơ, giao trong 22 ngày",Low,Pending
+2032,Mẫu bổ sung,sau 8 ngày giao cho thầy 17 nồi cơm điện,Low,Pending
+2033,Mẫu bổ sung,sau 30 ngày giao 7 nồi cơm điện,Low,Pending
+2034,Mẫu bổ sung,trong 9 ngày giao cho thầy 2 thùng giấy A4,Low,Pending
+2035,Mẫu bổ sung,cần 2 nồi cơm điện tháng tới,Low,Pending
+2036,Mẫu bổ sung,"khách đặt 7 màn hình, giao trong 2 tuần",Low,Pending
+2037,Mẫu bổ sung,tháng sau giao cho thầy 15 bình nước,Low,Pending
+2038,Mẫu bổ sung,"khách đặt 4 áo đồng phục, giao sau 8 ngày",Low,Pending
+2039,Mẫu bổ sung,tháng tới giao 12 quạt đứng,Low,Pending
+2040,Mẫu bổ sung,cuối tháng sau giao 16 máy khoan,Low,Pending
+2041,Mẫu bổ sung,13 ngày nữa gửi cho anh 12 ghế văn phòng,Low,Pending
+2042,Mẫu bổ sung,"khách đặt 3 màn hình, giao sau 8 ngày",Low,Pending
+2043,Mẫu bổ sung,cần 2 ghế văn phòng trong bảy ngày,Low,Pending
+2044,Mẫu bổ sung,sau mười ngày giao cho thầy 8 áo đồng phục,Low,Pending
+2045,Mẫu bổ sung,"khách đặt 7 màn hình, giao trong 1 tuần",Low,Pending
+2046,Mẫu bổ sung,giao cho chị một cái đèn bàn trong 6 ngày,Low,Pending
+2047,Mẫu bổ sung,cần 5 áo đồng phục trong 27 ngày,Low,Pending
+2048,Mẫu bổ sung,giao cho chị một cái thùng giấy A4 11 ngày nữa,Low,Pending
+2049,Mẫu bổ sung,giao cho chị một cái hộp khẩu trang 17 ngày nữa,Low,Pending
+2050,Mẫu bổ sung,cần 13 đèn bàn tuần tới,Low,Pending
+2051,Mẫu bổ sung,cần 9 thùng giấy A4 cuối tháng sau,Low,Pending
+2052,Mẫu bổ sung,tháng sau gửi cho anh 17 đèn bàn,Low,Pending
+2053,Mẫu bổ sung,giao cho chị một cái laptop cuối tháng sau,Low,Pending
+2054,Mẫu bổ sung,"khách đặt 12 bình nước, giao 19 ngày nữa",Low,Pending
+2055,Mẫu bổ sung,trong 13 ngày gửi cho anh 4 quạt đứng,Low,Pending
+2056,Mẫu bổ sung,30 ngày nữa gửi cho anh 9 áo đồng phục,Low,Pending
+2057,Mẫu bổ sung,23 ngày nữa giao cho thầy 9 màn hình,Low,Pending
+2058,Mẫu bổ sung,8 ngày nữa giao 5 bình nước,Low,Pending
+2059,Mẫu bổ sung,giao 20 tủ hồ sơ 28 ngày nữa,Low,Pending
+2060,Mẫu bổ sung,"khách đặt 5 hộp khẩu trang, giao trong 8 ngày",Low,Pending
+2061,Mẫu bổ sung,"khách đặt 16 màn hình, giao 13 ngày nữa",Low,Pending
+2062,Mẫu bổ sung,cần 13 tủ hồ sơ sau 9 ngày,Low,Pending
+2063,Mẫu bổ sung,giao cho chị một cái đèn bàn trong 29 ngày,Low,Pending
+2064,Mẫu bổ sung,tháng tới gửi cho anh 8 áo đồng phục,Low,Pending
+2065,Mẫu bổ sung,"khách đặt 16 nồi cơm điện, giao vào tháng sau",Low,Pending
+2066,Mẫu bổ sung,giao cho chị một cái đèn bàn sau 26 ngày,Low,Pending
+2067,Mẫu bổ sung,22 ngày nữa giao cho thầy 18 ghế văn phòng,Low,Pending
+2068,Mẫu bổ sung,giao 16 ghế văn phòng 13 ngày nữa,Low,Pending
+2069,Mẫu bổ sung,"khách đặt 18 bàn làm việc, giao trong 28 ngày",Low,Pending
+2070,Mẫu bổ sung,"khách đặt 11 áo đồng phục, giao trong 16 ngày",Low,Pending
+2071,Mẫu bổ sung,25 ngày nữa giao 12 thùng giấy A4,Low,Pending
+2072,Mẫu bổ sung,cần 11 chuột 13 ngày nữa,Low,Pending
+2073,Mẫu bổ sung,giao cho chị một cái quạt đứng trong 20 ngày,Low,Pending
+2074,Mẫu bổ sung,cần 2 đèn bàn trong 14 ngày,Low,Pending
+2075,Mẫu bổ sung,cần 7 bình nước trong 20 ngày,Low,Pending
+2076,Mẫu bổ sung,23 ngày nữa giao cho thầy 13 bình nước,Low,Pending
+2077,Mẫu bổ sung,cần 2 đèn bàn trong 24 ngày,Low,Pending
+2078,Mẫu bổ sung,trong 1 tuần giao 7 chuột,Low,Pending
+2079,Mẫu bổ sung,giao cho chị một cái ghế văn phòng 27 ngày nữa,Low,Pending
+2080,Mẫu bổ sung,trong 15 ngày giao cho thầy 6 bàn làm việc,Low,Pending
+2081,Mẫu bổ sung,cần 11 áo đồng phục sau 27 ngày,Low,Pending
+2082,Mẫu bổ sung,trong 1 tuần gửi cho anh 2 laptop,Low,Pending
+2083,Mẫu bổ sung,sau 26 ngày gửi cho anh 7 bàn làm việc,Low,Pending
+2084,Mẫu bổ sung,giao cho chị một cái quạt đứng trong 16 ngày,Low,Pending
+2085,Mẫu bổ sung,tuần sau giao 20 tủ hồ sơ,Low,Pending
+2086,Mẫu bổ sung,cần 14 quạt đứng tuần sau,Low,Pending
+2087,Mẫu bổ sung,giao 2 bình nước sau 30 ngày,Low,Pending
+2088,Mẫu bổ sung,"khách đặt 12 laptop, giao 29 ngày nữa",Low,Pending
+2089,Mẫu bổ sung,trong 7 ngày giao cho thầy 17 thùng giấy A4,Low,Pending
+2090,Mẫu bổ sung,"khách đặt 1 áo đồng phục, giao 10 ngày nữa",Low,Pending
+2091,Mẫu bổ sung,sau 21 ngày giao 12 màn hình,Low,Pending
+2092,Mẫu bổ sung,giao 13 bình nước 25 ngày nữa,Low,Pending
+2093,Mẫu bổ sung,sau 10 ngày giao 3 đèn bàn,Low,Pending
+2094,Mẫu bổ sung,tuần tới gửi cho anh 10 quạt đứng,Low,Pending
+2095,Mẫu bổ sung,giao cho chị một cái chuột tuần tới,Low,Pending
+2096,Mẫu bổ sung,"khách đặt 5 chuột, giao tháng tới",Low,Pending
+2097,Mẫu bổ sung,tháng tới gửi cho anh 7 ghế văn phòng,Low,Pending
+2098,Mẫu bổ sung,giao 8 thùng giấy A4 sau 21 ngày,Low,Pending
+2099,Mẫu bổ sung,1 tháng nữa giao 1 máy khoan,Low,Pending
+2100,Mẫu bổ sung,sau 9 ngày giao 4 chuột,Low,Pending
+2101,Mẫu bổ sung,cần 9 bàn làm việc tháng tới,Low,Pending
+2102,Mẫu bổ sung,giao cho chị một cái máy khoan trong 11 ngày,Low,Pending
+2103,Mẫu bổ sung,"khách đặt 4 áo đồng phục, giao sau 7 ngày",Low,Pending
+2104,Mẫu bổ sung,giao 4 tủ hồ sơ vào tháng sau,Low,Pending
+2105,Mẫu bổ sung,cần 4 bình nước 11 ngày nữa,Low,Pending
+2106,Mẫu bổ sung,cần 5 thùng giấy A4 trong 6 ngày,Low,Pending
+2107,Mẫu bổ sung,sau 17 ngày gửi cho anh 14 áo đồng phục,Low,Pending
+2108,Mẫu bổ sung,"khách đặt 17 màn hình, giao sau 22 ngày",Low,Pending
+2109,Mẫu bổ sung,cần 4 bình nước trong 20 ngày,Low,Pending
+2110,Mẫu bổ sung,sau 18 ngày gửi cho anh 4 bàn làm việc,Low,Pending
+2111,Mẫu bổ sung,cần 7 máy khoan sau 30 ngày,Low,Pending
+2112,Mẫu bổ sung,tuần tới giao cho thầy 9 đèn bàn,Low,Pending
+2113,Mẫu bổ sung,trong 1 tuần giao 12 hộp khẩu trang,Low,Pending
+2114,Mẫu bổ sung,1 tháng nữa gửi cho anh 6 laptop,Low,Pending
+2115,Mẫu bổ sung,cần 7 hộp khẩu trang tháng sau,Low,Pending
+2116,Mẫu bổ sung,sau 6 ngày gửi cho anh 8 laptop,Low,Pending
+2117,Mẫu bổ sung,"khách đặt 3 nồi cơm điện, giao trong 19 ngày",Low,Pending
+2118,Mẫu bổ sung,trong 1 tuần giao cho thầy 19 áo đồng phục,Low,Pending
+2119,Mẫu bổ sung,cuối tháng sau giao 3 bàn làm việc,Low,Pending
+2120,Mẫu bổ sung,giao 4 nồi cơm điện 12 ngày nữa,Low,Pending
+2121,Mẫu bổ sung,"khách đặt 8 quạt đứng, giao 22 ngày nữa",Low,Pending
+2122,Mẫu bổ sung,sau 17 ngày gửi cho anh 15 laptop,Low,Pending
+2123,Mẫu bổ sung,trong 10 ngày giao cho thầy 6 đèn bàn,Low,Pending
+2124,Mẫu bổ sung,27 ngày nữa giao cho thầy 10 chuột,Low,Pending
+2125,Mẫu bổ sung,cần 4 máy in sau 10 ngày,Low,Pending
+2126,Mẫu bổ sung,giao 5 áo đồng phục sau 26 ngày,Low,Pending
+2127,Mẫu bổ sung,tháng sau gửi cho anh 12 nồi cơm điện,Low,Pending
+2128,Mẫu bổ sung,giao cho chị một cái nồi cơm điện sau 16 ngày,Low,Pending
+2129,Mẫu bổ sung,sau 19 ngày gửi cho anh 11 ghế văn phòng,Low,Pending
+2130,Mẫu bổ sung,cần 13 quạt đứng 16 ngày nữa,Low,Pending
+2131,Mẫu bổ sung,tuần tới giao cho thầy 13 hộp khẩu trang,Low,Pending
+2132,Mẫu bổ sung,trong 26 ngày giao cho thầy 14 áo đồng phục,Low,Pending
+2133,Mẫu bổ sung,giao 5 hộp khẩu trang sau 12 ngày,Low,Pending
+2134,Mẫu bổ sung,2 tuần nữa giao cho thầy 6 máy in,Low,Pending
+2135,Mẫu bổ sung,giao cho chị một cái bàn làm việc tháng sau,Low,Pending
+2136,Mẫu bổ sung,vào tháng sau giao 20 tủ hồ sơ,Low,Pending
+2137,Mẫu bổ sung,giao cho chị một cái đèn bàn sau 21 ngày,Low,Pending
+2138,Mẫu bổ sung,cần 16 máy in trong 2 tuần,Low,Pending
+2139,Mẫu bổ sung,cần 2 máy in 13 ngày nữa,Low,Pending
+2140,Mẫu bổ sung,"khách đặt 11 laptop, giao tháng sau",Low,Pending
+2141,Mẫu bổ sung,sau mười ngày giao cho thầy 19 hộp khẩu trang,Low,Pending
+2142,Mẫu bổ sung,"khách đặt 11 bình nước, giao tuần tới",Low,Pending
+2143,Mẫu bổ sung,"khách đặt 20 máy in, giao vào tuần sau",Low,Pending
+2144,Mẫu bổ sung,"khách đặt 8 quạt đứng, giao vào tuần sau",Low,Pending
+2145,Mẫu bổ sung,"khách đặt 13 ghế văn phòng, giao sau 11 ngày",Low,Pending
+2146,Mẫu bổ sung,giao 6 bình nước tuần sau,Low,Pending
+2147,Mẫu bổ sung,trong 26 ngày giao cho thầy 16 đèn bàn,Low,Pending
+2148,Mẫu bổ sung,giao 16 chuột 8 ngày nữa,Low,Pending
+2149,Mẫu bổ sung,1 tháng nữa gửi cho anh 9 laptop,Low,Pending
+2150,Mẫu bổ sung,1 tháng nữa giao 18 áo đồng phục,Low,Pending
+2151,Mẫu bổ sung,cần 8 máy in 2 tuần nữa,Low,Pending
+2152,Mẫu bổ sung,cần 19 quạt đứng trong 16 ngày,Low,Pending
+2153,Mẫu bổ sung,27 ngày nữa giao cho thầy 16 quạt đứng,Low,Pending
+2154,Mẫu bổ sung,giao 16 hộp khẩu trang trong 7 ngày,Low,Pending
+2155,Mẫu bổ sung,giao 13 tủ hồ sơ sau 9 ngày,Low,Pending
+2156,Mẫu bổ sung,giao cho chị một cái laptop sau 16 ngày,Low,Pending
+2157,Mẫu bổ sung,24 ngày nữa giao cho thầy 20 máy khoan,Low,Pending
+2158,Mẫu bổ sung,giao cho chị một cái thùng giấy A4 trong 2 tuần,Low,Pending
+2159,Mẫu bổ sung,sau 11 ngày gửi cho anh 12 đèn bàn,Low,Pending
+2160,Mẫu bổ sung,trong 2 tuần giao cho thầy 8 đèn bàn,Low,Pending
+2161,Mẫu bổ sung,vào tuần sau gửi cho anh 18 bàn làm việc,Low,Pending
+2162,Mẫu bổ sung,"khách đặt 12 hộp khẩu trang, giao trong 1 tuần",Low,Pending
+2163,Mẫu bổ sung,giao 4 bàn làm việc trong mười ngày,Low,Pending
+2164,Mẫu bổ sung,giao 11 chuột 21 ngày nữa,Low,Pending
+2165,Mẫu bổ sung,giao cho chị một cái chuột sau 18 ngày,Low,Pending
+2166,Mẫu bổ sung,giao 6 quạt đứng sau 22 ngày,Low,Pending
+2167,Mẫu bổ sung,12 ngày nữa giao cho thầy 14 máy in,Low,Pending
+2168,Mẫu bổ sung,giao cho chị một cái thùng giấy A4 trong 20 ngày,Low,Pending
+2169,Mẫu bổ sung,2 tuần nữa giao cho thầy 13 thùng giấy A4,Low,Pending
+2170,Mẫu bổ sung,mười ngày nữa giao cho thầy 7 hộp khẩu trang,Low,Pending
+2171,Mẫu bổ sung,giao 14 laptop sau 20 ngày,Low,Pending
+2172,Mẫu bổ sung,1 tháng nữa giao cho thầy 15 quạt đứng,Low,Pending
+2173,Mẫu bổ sung,vào tháng sau giao 16 laptop,Low,Pending
+2174,Mẫu bổ sung,"khách đặt 2 bình nước, giao vào tuần sau",Low,Pending
+2175,Mẫu bổ sung,cuối tháng sau giao cho thầy 19 quạt đứng,Low,Pending
+2176,Mẫu bổ sung,trong 27 ngày giao cho thầy 6 hộp khẩu trang,Low,Pending
+2177,Mẫu bổ sung,"khách đặt 5 máy in, giao vào tuần sau",Low,Pending
+2178,Mẫu bổ sung,"khách đặt 20 máy khoan, giao 29 ngày nữa",Low,Pending
+2179,Mẫu bổ sung,giao cho chị một cái tủ hồ sơ 10 ngày nữa,Low,Pending
+2180,Mẫu bổ sung,22 ngày nữa gửi cho anh 13 chuột,Low,Pending
+2181,Mẫu bổ sung,cần 5 ghế văn phòng trong 2 tuần,Low,Pending
+2182,Mẫu bổ sung,giao cho chị một cái màn hình 1 tháng nữa,Low,Pending
+2183,Mẫu bổ sung,cuối tháng sau giao cho thầy 11 hộp khẩu trang,Low,Pending
+2184,Mẫu bổ sung,"khách đặt 7 thùng giấy A4, giao sau năm ngày",Low,Pending
+2185,Mẫu bổ sung,giao cho chị một cái áo đồng phục vào tuần sau,Low,Pending
+2186,Mẫu bổ sung,"khách đặt 5 hộp khẩu trang, giao sau 27 ngày",Low,Pending
+2187,Mẫu bổ sung,giao cho chị một cái hộp khẩu trang 29 ngày nữa,Low,Pending
+2188,Mẫu bổ sung,"khách đặt 4 bàn làm việc, giao tháng sau",Low,Pending
+2189,Mẫu bổ sung,giao cho chị một cái máy khoan 2 tuần nữa,Low,Pending
+2190,Mẫu bổ sung,"khách đặt 18 màn hình, giao cuối tháng sau",Low,Pending
+2191,Mẫu bổ sung,sau 18 ngày giao cho thầy 1 bình nước,Low,Pending
+2192,Mẫu bổ sung,giao 13 ghế văn phòng sau 11 ngày,Low,Pending
+2193,Mẫu bổ sung,"khách đặt 2 thùng giấy A4, giao 15 ngày nữa",Low,Pending
+2194,Mẫu bổ sung,11 ngày nữa giao cho thầy 6 màn hình,Low,Pending
+2195,Mẫu bổ sung,22 ngày nữa giao 2 hộp khẩu trang,Low,Pending
+2196,Mẫu bổ sung,vào tháng sau giao 18 laptop,Low,Pending
+2197,Mẫu bổ sung,sau mười ngày giao cho thầy 15 máy in,Low,Pending
+2198,Mẫu bổ sung,"khách đặt 18 tủ hồ sơ, giao 7 ngày nữa",Low,Pending
+2199,Mẫu bổ sung,giao cho chị một cái hộp khẩu trang trong 11 ngày,Low,Pending
+2200,Mẫu bổ sung,cần 13 tủ hồ sơ 27 ngày nữa,Low,Pending
+2201,Mẫu bổ sung,giao cho chị một cái laptop 11 ngày nữa,Low,Pending
+2202,Mẫu bổ sung,vào tháng sau giao 20 đèn bàn,Low,Pending
+2203,Mẫu bổ sung,trong 2 tuần giao cho thầy 8 nồi cơm điện,Low,Pending
+2204,Mẫu bổ sung,trong 30 ngày giao cho thầy 19 bình nước,Low,Pending
+2205,Mẫu bổ sung,tháng tới giao cho thầy 7 màn hình,Low,Pending
+2206,Mẫu bổ sung,trong 27 ngày giao 3 ghế văn phòng,Low,Pending
+2207,Mẫu bổ sung,"khách đặt 17 máy in, giao 1 tháng nữa",Low,Pending
+2208,Mẫu bổ sung,giao 14 màn hình 14 ngày nữa,Low,Pending
+2209,Mẫu bổ sung,12 ngày nữa giao 6 máy khoan,Low,Pending
+2210,Mẫu bổ sung,giao 11 quạt đứng sau 24 ngày,Low,Pending
+2211,Mẫu bổ sung,giao 5 nồi cơm điện 29 ngày nữa,Low,Pending
+2212,Mẫu bổ sung,giao cho chị một cái bàn làm việc 24 ngày nữa,Low,Pending
+2213,Mẫu bổ sung,cần 19 bình nước vào tháng sau,Low,Pending
+2214,Mẫu bổ sung,giao 11 bình nước trong mười ngày,Low,Pending
+2215,Mẫu bổ sung,1 tháng nữa giao 17 máy in,Low,Pending
+2216,Mẫu bổ sung,trong 1 tuần giao 14 bình nước,Low,Pending
+2217,Mẫu bổ sung,cần 3 chuột trong mười ngày,Low,Pending
+2218,Mẫu bổ sung,tháng tới giao 11 chuột,Low,Pending
+2219,Mẫu bổ sung,vào tháng sau gửi cho anh 7 bàn làm việc,Low,Pending
+2220,Mẫu bổ sung,cần 18 đèn bàn trong 6 ngày,Low,Pending
+2221,Mẫu bổ sung,giao 12 quạt đứng 8 ngày nữa,Low,Pending
+2222,Mẫu bổ sung,"khách đặt 20 nồi cơm điện, giao 9 ngày nữa",Low,Pending
+2223,Mẫu bổ sung,giao 11 tủ hồ sơ sau 19 ngày,Low,Pending
+2224,Mẫu bổ sung,cần 9 bình nước 19 ngày nữa,Low,Pending
+2225,Mẫu bổ sung,giao 17 đèn bàn 2 tuần nữa,Low,Pending
+2226,Mẫu bổ sung,giao cho chị một cái quạt đứng vào tháng sau,Low,Pending
+2227,Mẫu bổ sung,giao 10 nồi cơm điện sau 29 ngày,Low,Pending
+2228,Mẫu bổ sung,trong 17 ngày gửi cho anh 17 máy in,Low,Pending
+2229,Mẫu bổ sung,sau 5 ngày giao 18 bình nước,Low,Pending
+2230,Mẫu bổ sung,"khách đặt 3 thùng giấy A4, giao trong bảy ngày",Low,Pending
+2231,Mẫu bổ sung,trong 18 ngày giao cho thầy 14 đèn bàn,Low,Pending
+2232,Mẫu bổ sung,tuần tới giao 18 đèn bàn,Low,Pending
+2233,Mẫu bổ sung,"khách đặt 3 hộp khẩu trang, giao sau 24 ngày",Low,Pending
+2234,Mẫu bổ sung,giao 15 hộp khẩu trang năm ngày nữa,Low,Pending
+2235,Mẫu bổ sung,giao 3 máy in sau 11 ngày,Low,Pending
+2236,Mẫu bổ sung,trong 14 ngày giao 9 bình nước,Low,Pending
+2237,Mẫu bổ sung,giao cho chị một cái nồi cơm điện 13 ngày nữa,Low,Pending
+2238,Mẫu bổ sung,cần 13 quạt đứng tháng tới,Low,Pending
+2239,Mẫu bổ sung,cần 11 laptop vào tuần sau,Low,Pending
+2240,Mẫu bổ sung,"khách đặt 4 bình nước, giao sau 5 ngày",Low,Pending
+2241,Mẫu bổ sung,"khách đặt 20 máy in, giao sau 10 ngày",Low,Pending
+2242,Mẫu bổ sung,"khách đặt 3 chuột, giao 2 tuần nữa",Low,Pending
+2243,Mẫu bổ sung,giao 10 bàn làm việc 24 ngày nữa,Low,Pending
+2244,Mẫu bổ sung,giao cho chị một cái màn hình tháng sau,Low,Pending
+2245,Mẫu bổ sung,cần 13 đèn bàn sau 8 ngày,Low,Pending
+2246,Mẫu bổ sung,cần 6 bình nước trong mười ngày,Low,Pending
+2247,Mẫu bổ sung,2 tuần nữa giao 13 bàn làm việc,Low,Pending
+2248,Mẫu bổ sung,2 tuần nữa gửi cho anh 5 màn hình,Low,Pending
+2249,Mẫu bổ sung,giao 18 đèn bàn trong 23 ngày,Low,Pending
+2250,Mẫu bổ sung,giao 2 laptop tuần tới,Low,Pending
+2251,Mẫu bổ sung,giao cho chị một cái máy in 25 ngày nữa,Low,Pending
+2252,Mẫu bổ sung,trong 2 tuần giao 12 thùng giấy A4,Low,Pending
+2253,Mẫu bổ sung,"khách đặt 17 ghế văn phòng, giao sau 25 ngày",Low,Pending
+2254,Mẫu bổ sung,11 ngày nữa giao 8 máy khoan,Low,Pending
+2255,Mẫu bổ sung,sau 11 ngày giao 4 ghế văn phòng,Low,Pending
+2256,Mẫu bổ sung,1 tháng nữa giao cho thầy 18 quạt đứng,Low,Pending
+2257,Mẫu bổ sung,giao 10 áo đồng phục sau 13 ngày,Low,Pending
+2258,Mẫu bổ sung,vào tháng sau gửi cho anh 4 thùng giấy A4,Low,Pending
+2259,Mẫu bổ sung,7 ngày nữa gửi cho anh 12 ghế văn phòng,Low,Pending
+2260,Mẫu bổ sung,giao 10 máy khoan sau 13 ngày,Low,Pending
+2261,Mẫu bổ sung,trong 1 tuần giao 11 quạt đứng,Low,Pending
+2262,Mẫu bổ sung,25 ngày nữa gửi cho anh 20 áo đồng phục,Low,Pending
+2263,Mẫu bổ sung,"khách đặt 19 ghế văn phòng, giao trong 1 tuần",Low,Pending
+2264,Mẫu bổ sung,sau 26 ngày giao cho thầy 11 tủ hồ sơ,Low,Pending
+2265,Mẫu bổ sung,giao 11 thùng giấy A4 trong mười ngày,Low,Pending
+2266,Mẫu bổ sung,"khách đặt 14 màn hình, giao tháng tới",Low,Pending
+2267,Mẫu bổ sung,tuần tới giao 11 nồi cơm điện,Low,Pending
+2268,Mẫu bổ sung,cần 15 chuột 25 ngày nữa,Low,Pending
+2269,Mẫu bổ sung,cần 18 máy in trong 27 ngày,Low,Pending
+2270,Mẫu bổ sung,"khách đặt 20 máy in, giao 18 ngày nữa",Low,Pending
+2271,Mẫu bổ sung,trong 1 tuần giao cho thầy 5 nồi cơm điện,Low,Pending
+2272,Mẫu bổ sung,sau 14 ngày giao 9 hộp khẩu trang,Low,Pending
+2273,Mẫu bổ sung,"khách đặt 3 nồi cơm điện, giao trong 7 ngày",Low,Pending
+2274,Mẫu bổ sung,sau 8 ngày giao cho thầy 17 áo đồng phục,Low,Pending
+2275,Mẫu bổ sung,tháng tới giao cho thầy 19 máy khoan,Low,Pending
+2276,Mẫu bổ sung,sau 9 ngày giao cho thầy 19 thùng giấy A4,Low,Pending
+2277,Mẫu bổ sung,giao cho chị một cái bình nước trong 2 tuần,Low,Pending
+2278,Mẫu bổ sung,cần 5 chuột tuần tới,Low,Pending
+2279,Mẫu bổ sung,21 ngày nữa giao 19 hộp khẩu trang,Low,Pending
+2280,Mẫu bổ sung,cuối tháng sau giao 15 bình nước,Low,Pending
+2281,Mẫu bổ sung,giao 13 chuột 2 tuần nữa,Low,Pending
+2282,Mẫu bổ sung,giao 8 đèn bàn trong 26 ngày,Low,Pending
+2283,Mẫu bổ sung,tháng tới giao cho thầy 17 ghế văn phòng,Low,Pending
+2284,Mẫu bổ sung,sau 23 ngày giao 6 máy khoan,Low,Pending
+2285,Mẫu bổ sung,"khách đặt 16 chuột, giao trong 10 ngày",Low,Pending
+2286,Mẫu bổ sung,trong 13 ngày giao 16 thùng giấy A4,Low,Pending
+2287,Mẫu bổ sung,trong 10 ngày gửi cho anh 12 thùng giấy A4,Low,Pending
+2288,Mẫu bổ sung,"khách đặt 7 bình nước, giao tháng tới",Low,Pending
+2289,Mẫu bổ sung,cần 16 nồi cơm điện trong 2 tuần,Low,Pending
+2290,Mẫu bổ sung,giao 2 áo đồng phục 29 ngày nữa,Low,Pending
+2291,Mẫu bổ sung,giao 17 áo đồng phục 17 ngày nữa,Low,Pending
+2292,Mẫu bổ sung,2 tuần nữa giao cho thầy 9 máy khoan,Low,Pending
+2293,Mẫu bổ sung,giao cho chị một cái tủ hồ sơ 1 tháng nữa,Low,Pending
+2294,Mẫu bổ sung,sau 14 ngày gửi cho anh 19 áo đồng phục,Low,Pending
+2295,Mẫu bổ sung,giao cho chị một cái tủ hồ sơ sau mười ngày,Low,Pending
+2296,Mẫu bổ sung,giao cho chị một cái chuột vào tuần sau,Low,Pending
+2297,Mẫu bổ sung,cần 16 nồi cơm điện sau 5 ngày,Low,Pending
+2298,Mẫu bổ sung,giao cho chị một cái quạt đứng trong 26 ngày,Low,Pending
+2299,Mẫu bổ sung,18 ngày nữa giao 3 bình nước,Low,Pending
+2300,Mẫu bổ sung,trong 25 ngày giao 5 ghế văn phòng,Low,Pending
+2301,Mẫu bổ sung,trong 20 ngày gửi cho anh 20 hộp khẩu trang,Low,Pending
+2302,Mẫu bổ sung,"khách đặt 8 tủ hồ sơ, giao năm ngày nữa",Low,Pending
+2303,Mẫu bổ sung,"khách đặt 4 quạt đứng, giao tuần tới",Low,Pending
+2304,Mẫu bổ sung,cần 7 máy khoan sau 25 ngày,Low,Pending
+2305,Mẫu bổ sung,"khách đặt 14 laptop, giao 9 ngày nữa",Low,Pending
+2306,Mẫu bổ sung,giao 5 máy khoan sau 25 ngày,Low,Pending
+2307,Mẫu bổ sung,sau 23 ngày giao 17 laptop,Low,Pending
+2308,Mẫu bổ sung,giao 6 màn hình trong 28 ngày,Low,Pending
+2309,Mẫu bổ sung,giao cho chị một cái máy khoan trong 7 ngày,Low,Pending
+2310,Mẫu bổ sung,"khách đặt 10 máy in, giao sau bảy ngày",Low,Pending
+2311,Mẫu bổ sung,cần 20 quạt đứng tháng sau,Low,Pending
+2312,Mẫu bổ sung,trong 2 tuần giao 8 đèn bàn,Low,Pending
+2313,Mẫu bổ sung,giao cho chị một cái bàn làm việc trong 28 ngày,Low,Pending
+2314,Mẫu bổ sung,giao cho chị một cái màn hình trong 26 ngày,Low,Pending
+2315,Mẫu bổ sung,"khách đặt 11 nồi cơm điện, giao trong 2 tuần",Low,Pending
+2316,Mẫu bổ sung,giao cho chị một cái máy in 5 ngày nữa,Low,Pending
+2317,Mẫu bổ sung,cần 13 ghế văn phòng sau 18 ngày,Low,Pending
+2318,Mẫu bổ sung,giao 7 bình nước 1 tháng nữa,Low,Pending
+2319,Mẫu bổ sung,"khách đặt 14 đèn bàn, giao trong 24 ngày",Low,Pending
+2320,Mẫu bổ sung,giao cho chị một cái ghế văn phòng vào tuần sau,Low,Pending
+2321,Mẫu bổ sung,giao cho chị một cái laptop tháng tới,Low,Pending
+2322,Mẫu bổ sung,giao cho chị một cái máy in tháng sau,Low,Pending
+2323,Mẫu bổ sung,"khách đặt 5 nồi cơm điện, giao trong 2 tuần",Low,Pending
+2324,Mẫu bổ sung,vào tuần sau giao cho thầy 1 nồi cơm điện,Low,Pending
+2325,Mẫu bổ sung,giao cho chị một cái chuột sau 10 ngày,Low,Pending
+2326,Mẫu bổ sung,"khách đặt 17 tủ hồ sơ, giao 5 ngày nữa",Low,Pending
+2327,Mẫu bổ sung,cuối tháng sau giao cho thầy 16 bàn làm việc,Low,Pending
+2328,Mẫu bổ sung,sau 17 ngày gửi cho anh 19 bàn làm việc,Low,Pending
+2329,Mẫu bổ sung,cần 5 màn hình tuần tới,Low,Pending
+2330,Mẫu bổ sung,sau 15 ngày giao cho thầy 8 nồi cơm điện,Low,Pending
+2331,Mẫu bổ sung,2 tuần nữa gửi cho anh 20 nồi cơm điện,Low,Pending
+2332,Mẫu bổ sung,cần 9 thùng giấy A4 sau 5 ngày,Low,Pending
+2333,Mẫu bổ sung,"khách đặt 1 máy khoan, giao tuần tới",Low,Pending
+2334,Mẫu bổ sung,giao 17 laptop 1 tháng nữa,Low,Pending
+2335,Mẫu bổ sung,"khách đặt 7 hộp khẩu trang, giao 27 ngày nữa",Low,Pending
+2336,Mẫu bổ sung,cần 12 máy in sau 24 ngày,Low,Pending
+2337,Mẫu bổ sung,cần 19 màn hình 13 ngày nữa,Low,Pending
+2338,Mẫu bổ sung,trong 1 tuần giao cho thầy 18 tủ hồ sơ,Low,Pending
+2339,Mẫu bổ sung,giao cho chị một cái áo đồng phục tháng sau,Low,Pending
+2340,Mẫu bổ sung,cuối tháng sau giao cho thầy 7 tủ hồ sơ,Low,Pending
+2341,Mẫu bổ sung,sau 27 ngày giao cho thầy 18 quạt đứng,Low,Pending
+2342,Mẫu bổ sung,tháng sau gửi cho anh 18 bình nước,Low,Pending
+2343,Mẫu bổ sung,vào tuần sau gửi cho anh 10 máy khoan,Low,Pending
+2344,Mẫu bổ sung,sau 22 ngày giao cho thầy 13 hộp khẩu trang,Low,Pending
+2345,Mẫu bổ sung,5 ngày nữa giao cho thầy 4 hộp khẩu trang,Low,Pending
+2346,Mẫu bổ sung,cần 6 máy in trong bảy ngày,Low,Pending
+2347,Mẫu bổ sung,giao cho chị một cái bàn làm việc mười ngày nữa,Low,Pending
+2348,Mẫu bổ sung,sau 11 ngày giao cho thầy 18 máy khoan,Low,Pending
+2349,Mẫu bổ sung,sau 5 ngày giao 13 áo đồng phục,Low,Pending
+2350,Mẫu bổ sung,sau 23 ngày giao cho thầy 3 đèn bàn,Low,Pending
+2351,Mẫu bổ sung,cần 20 tủ hồ sơ trong 16 ngày,Low,Pending
+2352,Mẫu bổ sung,giao 9 thùng giấy A4 trong 2 tuần,Low,Pending
+2353,Mẫu bổ sung,giao 20 laptop tuần sau,Low,Pending
+2354,Mẫu bổ sung,cần 20 áo đồng phục tuần tới,Low,Pending
+2355,Mẫu bổ sung,trong 27 ngày gửi cho anh 20 laptop,Low,Pending
+2356,Mẫu bổ sung,"khách đặt 16 quạt đứng, giao trong 6 ngày",Low,Pending
+2357,Mẫu bổ sung,sau 29 ngày giao 17 màn hình,Low,Pending
+2358,Mẫu bổ sung,giao 20 bình nước vào tuần sau,Low,Pending
+2359,Mẫu bổ sung,"khách đặt 8 máy khoan, giao sau 26 ngày",Low,Pending
+2360,Mẫu bổ sung,"khách đặt 2 chuột, giao 8 ngày nữa",Low,Pending
+2361,Mẫu bổ sung,"khách đặt 1 ghế văn phòng, giao trong 16 ngày",Low,Pending
+2362,Mẫu bổ sung,tháng sau gửi cho anh 13 chuột,Low,Pending
+2363,Mẫu bổ sung,cần 19 thùng giấy A4 vào tuần sau,Low,Pending
+2364,Mẫu bổ sung,giao 3 nồi cơm điện sau 16 ngày,Low,Pending
+2365,Mẫu bổ sung,giao cho chị một cái hộp khẩu trang tuần tới,Low,Pending
+2366,Mẫu bổ sung,sau 29 ngày gửi cho anh 9 thùng giấy A4,Low,Pending
+2367,Mẫu bổ sung,cần 13 máy khoan sau 5 ngày,Low,Pending
+2368,Mẫu bổ sung,1 tháng nữa gửi cho anh 6 tủ hồ sơ,Low,Pending
+2369,Mẫu bổ sung,giao 18 máy in 2 tuần nữa,Low,Pending
+2370,Mẫu bổ sung,tuần sau gửi cho anh 11 máy in,Low,Pending
+2371,Mẫu bổ sung,11 ngày nữa gửi cho anh 18 đèn bàn,Low,Pending
+2372,Mẫu bổ sung,"khách đặt 15 tủ hồ sơ, giao tháng sau",Low,Pending
+2373,Mẫu bổ sung,mười ngày nữa giao cho thầy 8 bàn làm việc,Low,Pending
+2374,Mẫu bổ sung,2 tuần nữa giao cho thầy 15 áo đồng phục,Low,Pending
+2375,Mẫu bổ sung,giao cho chị một cái quạt đứng sau 19 ngày,Low,Pending
+2376,Mẫu bổ sung,trong mười ngày gửi cho anh 3 tủ hồ sơ,Low,Pending
+2377,Mẫu bổ sung,"khách đặt 8 bàn làm việc, giao 27 ngày nữa",Low,Pending
+2378,Mẫu bổ sung,cần 12 bình nước trong 1 tuần,Low,Pending
+2379,Mẫu bổ sung,giao 9 thùng giấy A4 20 ngày nữa,Low,Pending
+2380,Mẫu bổ sung,giao 13 áo đồng phục tuần sau,Low,Pending
+2381,Mẫu bổ sung,giao 18 nồi cơm điện sau 27 ngày,Low,Pending
+2382,Mẫu bổ sung,cần 11 chuột sau bảy ngày,Low,Pending
+2383,Mẫu bổ sung,cần 7 thùng giấy A4 8 ngày nữa,Low,Pending
+2384,Mẫu bổ sung,5 ngày nữa giao cho thầy 9 thùng giấy A4,Low,Pending
+2385,Mẫu bổ sung,vào tháng sau giao 8 đèn bàn,Low,Pending
+2386,Mẫu bổ sung,trong 15 ngày giao 4 máy in,Low,Pending
+2387,Mẫu bổ sung,"khách đặt 16 máy khoan, giao sau 5 ngày",Low,Pending
+2388,Mẫu bổ sung,tháng sau giao cho thầy 18 laptop,Low,Pending
+2389,Mẫu bổ sung,trong 1 tuần gửi cho anh 20 chuột,Low,Pending
+2390,Mẫu bổ sung,giao cho chị một cái quạt đứng trong 28 ngày,Low,Pending
+2391,Mẫu bổ sung,tháng sau giao cho thầy 17 màn hình,Low,Pending
+2392,Mẫu bổ sung,sau 11 ngày giao 19 ghế văn phòng,Low,Pending
+2393,Mẫu bổ sung,giao cho chị một cái quạt đứng trong 2 tuần,Low,Pending
+2394,Mẫu bổ sung,giao 17 chuột tuần tới,Low,Pending
+2395,Mẫu bổ sung,trong 20 ngày giao cho thầy 6 quạt đứng,Low,Pending
+2396,Mẫu bổ sung,"khách đặt 17 quạt đứng, giao 27 ngày nữa",Low,Pending
+2397,Mẫu bổ sung,"khách đặt 1 laptop, giao sau năm ngày",Low,Pending
+2398,Mẫu bổ sung,cần 19 máy in 30 ngày nữa,Low,Pending
+2399,Mẫu bổ sung,13 ngày nữa gửi cho anh 20 đèn bàn,Low,Pending
+2400,Mẫu bổ sung,7 ngày nữa giao 18 màn hình,Low,Pending

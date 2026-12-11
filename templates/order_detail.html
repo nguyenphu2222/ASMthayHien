@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Đơn #{{ order.order_id }}{% endblock %}
+{% block content %}
+<section class="panel">
+  <ol class="steps">
+    {% set steps = ["Pending","Processing","Completed"] %}
+    {% for s in steps %}<li class="{{ 'done' if order.status in steps and loop.index0 <= steps.index(order.status) }}">{{ s }}</li>{% endfor %}
+  </ol>
+  <h2>{{ order.customer_name }}</h2>
+  <p>{{ order.product_description }}</p>
+  <p>Ưu tiên (model dự đoán): <span class="tag {{ order.priority }}">{{ order.priority }}</span></p>
+  <a class="btn btn-outline-primary" href="/html/orders/{{ order.order_id }}/edit">Sửa đơn</a>
+  <p>
+  Nhãn đã xác nhận:
+  {{ order.confirmed_priority or "Chưa xác nhận" }}
+</p>
+
+<form method="post"
+      action="/html/orders/{{ order.order_id }}/confirm-priority"
+      class="panel">
+  <label for="confirmed_priority">Mức ưu tiên đúng của đơn này:</label>
+  <select id="confirmed_priority" name="confirmed_priority" required>
+    {% for p in ["High", "Medium", "Low"] %}
+      <option value="{{ p }}"
+        {% if order.confirmed_priority == p %}selected{% endif %}>
+        {{ p }}
+      </option>
+    {% endfor %}
+  </select>
+  <button class="btn btn-primary">Xác nhận / cập nhật nhãn</button>
+</form>
+</section>
+<h2>Email AI</h2>
+{% for log in order.logs %}<div class="panel email">{{ log.email_content }}</div>
+{% else %}<p class="muted">Chưa có email.</p>{% endfor %}
+{% endblock %}

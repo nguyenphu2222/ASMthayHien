@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block title %}Danh sách đơn hàng{% endblock %}
+{% block content %}
+{% if msg %}<div class="notice" role="status">{{ msg }}</div>{% endif %}
+
+<section class="panel">
+  <div class="d-flex justify-content-between"><strong>{{ total }} đơn hàng</strong>
+    <span class="muted">{% for s in ["Pending","Processing","Completed"] %}<a class="ms-3" href="?status={{ s }}">{{ s }}: {{ status_counts.get(s,0) }}</a>{% endfor %}</span></div>
+  <div class="ratio-bar">{% for p in ["High","Medium","Low"] %}<span class="bg-{{ p }}" style="flex:{{ counts.get(p,0) }}"></span>{% endfor %}</div>
+  {% for p in ["High","Medium","Low"] %}<a class="me-4 tag {{ p }}" href="?priority={{ p }}">{{ p }}: {{ counts.get(p,0) }}</a>{% endfor %}
+</section>
+
+<form class="filters" method="get">
+  <input class="form-control" name="q" value="{{ q }}" placeholder="Tìm mã đơn hoặc tên khách" aria-label="Tìm kiếm">
+  <select class="form-select" name="priority" aria-label="Lọc ưu tiên"><option value="">Mọi mức ưu tiên</option>
+    {% for p in ["High","Medium","Low"] %}<option {{ "selected" if p == priority }}>{{ p }}</option>{% endfor %}</select>
+  <select class="form-select" name="status" aria-label="Lọc trạng thái"><option value="">Mọi trạng thái</option>
+    {% for s in ["Pending","Processing","Completed"] %}<option {{ "selected" if s == status }}>{{ s }}</option>{% endfor %}</select>
+  <button class="btn btn-outline-dark">Lọc</button>
+  <a class="btn btn-link" href="/html/orders">Bỏ lọc</a>
+</form>
+
+<div class="panel p-0 table-responsive">
+  <table class="table table-hover align-middle mb-0">
+    <thead><tr><th>Mã</th><th>Khách hàng</th><th>Mô tả</th><th>Ưu tiên</th><th>Trạng thái</th><th class="text-end">Thao tác</th></tr></thead>
+    <tbody>
+    {% for o in orders %}
+      <tr class="row-{{ o.priority }}">
+        <td><a href="/html/orders/{{ o.order_id }}">#{{ o.order_id }}</a></td>
+        <td>{{ o.customer_name }}</td>
+        <td class="desc">{{ o.product_description }}</td>
+        <td><span class="tag {{ o.priority }}">{{ o.priority }}</span></td>
+        <td><select class="form-select form-select-sm status-select" data-id="{{ o.order_id }}" aria-label="Trạng thái đơn {{ o.order_id }}">
+          {% for s in ["Pending","Processing","Completed"] %}<option {{ "selected" if s == o.status }}>{{ s }}</option>{% endfor %}</select></td>
+        <td class="text-end text-nowrap">
+          <a class="btn btn-sm" href="/html/orders/{{ o.order_id }}" aria-label="Xem"><i class="bi bi-eye"></i></a>
+          <a class="btn btn-sm" href="/html/orders/{{ o.order_id }}/edit" aria-label="Sửa"><i class="bi bi-pencil"></i></a>
+          <form class="d-inline" method="post" action="/html/orders/{{ o.order_id }}/delete" data-confirm="Xóa đơn #{{ o.order_id }} và email liên quan?">
+            <button class="btn btn-sm" aria-label="Xóa"><i class="bi bi-trash"></i></button></form>
+        </td>
+      </tr>
+    {% else %}
+      <tr><td colspan="6" class="text-center muted py-4">Không có đơn hàng phù hợp. Hãy tạo đơn mới hoặc bỏ lọc.</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<h2 id="email-logs">Nhật ký Email AI</h2>
+{% for log in logs %}
+  <details class="panel" {{ "open" if loop.first }}>
+    <summary>Đơn #{{ log.order_id }}, {{ log.order.customer_name }}</summary>
+    <div class="email">{{ log.email_content }}</div>
+  </details>
+{% else %}
+  <p class="muted">Chưa có email. Email của đơn High xuất hiện sau ít giây, hãy tải lại trang.</p>
+{% endfor %}
+{% endblock %}

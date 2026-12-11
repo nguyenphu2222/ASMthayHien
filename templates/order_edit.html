@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Sửa đơn #{{ order.order_id }}{% endblock %}
+{% block content %}
+<form method="post" class="panel narrow">
+  <p>Ưu tiên hiện tại: <span class="tag {{ order.priority }}">{{ order.priority }}</span> <span class="muted">(phân loại lại nếu bạn đổi mô tả)</span></p>
+  {% include "_form.html" %}
+  <label class="form-label" for="status">Trạng thái</label>
+  <select id="status" name="status" class="form-select mb-3">
+    {% for s in ["Pending","Processing","Completed"] %}<option {{ "selected" if s == form.status }}>{{ s }}</option>{% endfor %}
+  </select>
+  <button class="btn btn-primary">Lưu thay đổi</button> <a class="btn btn-link" href="/html/orders">Hủy</a>
+</form>
+{% endblock %}
